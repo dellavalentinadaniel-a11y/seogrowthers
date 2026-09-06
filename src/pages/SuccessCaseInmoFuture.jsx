@@ -126,6 +126,8 @@ const SuccessCaseInmoFuture = () => {
             Solicitar Consultoría Gratuita <span className="material-symbols-outlined text-sm">arrow_forward</span>
           </a>
           <div className="absolute -right-20 -top-20 w-64 h-64 bg-primary-container/10 blur-[100px] rounded-full pointer-events-none"></div>
+        </section>
+
         {/* Servicios Aplicados en este Caso (Internal Linking Recíproco) */}
         <section className="mt-16 border-t border-outline-variant/10 pt-10">
           <span className="text-xs uppercase font-mono tracking-widest text-primary font-bold block mb-2">
