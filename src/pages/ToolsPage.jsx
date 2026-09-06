@@ -108,9 +108,9 @@ const ToolsPage = () => {
         {/* Hero/Section Title */}
         <div className="mb-16">
           <span className="font-label text-primary tracking-[0.2em] text-xs uppercase mb-4 block">Laboratorio de Arquitectura</span>
-          <h2 className="font-headline text-5xl md:text-6xl font-bold text-on-surface tracking-tight mb-6">
-            Herramientas de <span className="bg-gradient-to-r from-primary-container to-secondary-container bg-clip-text text-transparent">Nueva Generación</span>
-          </h2>
+          <h1 className="font-headline text-5xl md:text-6xl font-bold text-on-surface tracking-tight mb-6">
+            Herramientas Gratuitas de <span className="bg-gradient-to-r from-primary-container to-secondary-container bg-clip-text text-transparent">Diagnóstico y Crecimiento Digital</span>
+          </h1>
           <p className="max-w-2xl text-on-surface-variant text-lg leading-relaxed">
             Accede a utilidades de alto rendimiento diseñadas para el flujo de trabajo del ingeniero de 2026. Analizadores neuronales, simulación de nodos y terminales de baja latencia.
           </p>
@@ -388,6 +388,38 @@ const ToolsPage = () => {
             )}
           </motion.div>
         )}
+
+        {/* Conversion CTA Section */}
+        <section className="mt-20 glass-panel rounded-3xl p-8 md:p-12 border border-primary-container/30 bg-gradient-to-br from-surface-container-high/60 via-surface-container/40 to-surface-container-lowest relative overflow-hidden text-center">
+          <div className="absolute -right-16 -bottom-16 w-64 h-64 bg-primary-container/10 rounded-full blur-3xl pointer-events-none" />
+          <div className="relative z-10 max-w-2xl mx-auto space-y-4">
+            <span className="px-3.5 py-1 rounded-full text-xs font-mono font-semibold bg-primary-container/20 text-primary-container border border-primary-container/30 inline-block">
+              ¿Buscás una Solución a Medida?
+            </span>
+            <h3 className="font-headline text-2xl md:text-3xl font-bold text-white tracking-tight">
+              Llevá tus Herramientas y Operaciones al Siguiente Nivel
+            </h3>
+            <p className="text-slate-300 text-sm md:text-base leading-relaxed">
+              Desarrollamos pipelines de automatización, agentes de IA personalizados y arquitecturas web de ultra alta velocidad para empresas y agencias.
+            </p>
+            <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+              <a
+                href="/services/desarrollo-web-argentina"
+                className="w-full sm:w-auto px-6 py-3 rounded-xl bg-primary-container text-on-primary-container font-headline font-semibold text-sm hover:brightness-110 transition-all shadow-lg shadow-primary-container/20"
+              >
+                Conocer Servicios de Ingeniería
+              </a>
+              <a
+                href="https://wa.me/5492995504783?text=Hola,%20vi%20las%20herramientas%20de%20SEO%20Growthers%20y%20quiero%20consultar%20por%20un%20proyecto"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto px-6 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-white font-headline font-semibold text-sm border border-white/15 transition-all"
+              >
+                Hablar con un Especialista
+              </a>
+            </div>
+          </div>
+        </section>
       </main>
 
       {/* Side Decorative Elements */}

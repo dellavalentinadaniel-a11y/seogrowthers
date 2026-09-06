@@ -1,5 +1,6 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
+import { Link } from 'react-router-dom';
 import { m } from 'framer-motion';
 import { Scale, AlertCircle, Copyright, UserCheck, HelpCircle } from 'lucide-react';
 
@@ -33,8 +34,9 @@ const Terms = () => {
       className="min-h-screen pt-32 pb-20"
     >
       <Helmet>
-        <title>Términos de Servicio - AGENCY</title>
-        <meta name="description" content="Términos y condiciones de uso de los servicios de AGENCY." />
+        <title>Términos y Condiciones del Servicio | SEO Growthers</title>
+        <meta name="description" content="Conocé los términos de servicio y condiciones contractuales de uso de las soluciones de ingeniería web y SEO de SEO Growthers." />
+        <link rel="canonical" href="https://seogrowthers.com/terminos" />
       </Helmet>
 
       <div className="container mx-auto px-6 max-w-4xl">
@@ -60,22 +62,22 @@ const Terms = () => {
         <Section icon={Copyright} title="Propiedad Intelectual">
           <p>
             Los materiales contenidos en este sitio web están protegidos por las leyes de derechos de autor y marcas comerciales aplicables. 
-            Todo el contenido, incluyendo texto, gráficos, logotipos, imágenes y software, es propiedad de AGENCY o de sus proveedores de contenido.
+            Todo el contenido, incluyendo texto, gráficos, logotipos, imágenes y software, es propiedad de SEO Growthers o de sus proveedores de contenido.
           </p>
           <p>
-            Se concede permiso para descargar temporalmente una copia de los materiales (información o software) en el sitio web de AGENCY 
+            Se concede permiso para descargar temporalmente una copia de los materiales (información o software) en el sitio web de SEO Growthers 
             solo para visualización transitoria personal y no comercial.
           </p>
         </Section>
 
         <Section icon={AlertCircle} title="Limitaciones de Responsabilidad">
           <p>
-            En ningún caso AGENCY o sus proveedores serán responsables de ningún daño (incluyendo, sin limitación, daños por pérdida de datos o beneficios, 
-            o debido a la interrupción del negocio) que surjan del uso o la incapacidad de usar los materiales en el sitio web de AGENCY.
+            En ningún caso SEO Growthers o sus proveedores serán responsables de ningún daño (incluyendo, sin limitación, daños por pérdida de datos o beneficios, 
+            o debido a la interrupción del negocio) que surjan del uso o la incapacidad de usar los materiales en el sitio web de SEO Growthers.
           </p>
           <p>
-            Los materiales que aparecen en el sitio web de AGENCY podrían incluir errores técnicos, tipográficos o fotográficos. 
-            AGENCY no garantiza que ninguno de los materiales en su sitio web sea preciso, completo o actual.
+            Los materiales que aparecen en el sitio web de SEO Growthers podrían incluir errores técnicos, tipográficos o fotográficos. 
+            SEO Growthers no garantiza que ninguno de los materiales en su sitio web sea preciso, completo o actual.
           </p>
         </Section>
 
@@ -92,19 +94,27 @@ const Terms = () => {
 
         <Section icon={HelpCircle} title="Modificaciones">
           <p>
-            AGENCY puede revisar estos términos de servicio para su sitio web en cualquier momento sin previo aviso. 
+            SEO Growthers puede revisar estos términos de servicio para su sitio web en cualquier momento sin previo aviso. 
             Al utilizar este sitio web, aceptas estar vinculado por la versión actual de estos términos de servicio.
           </p>
         </Section>
 
         <div className="mt-16 p-8 bg-slate-900 border border-slate-800 rounded-2xl text-center">
-          <h3 className="text-2xl font-bold text-white mb-4">Contacto Legal</h3>
+          <h3 className="text-2xl font-bold text-white mb-4">Contacto Legal y Consultas</h3>
           <p className="text-gray-400 mb-6">
-            Para asuntos legales o preguntas sobre estos términos, contáctanos.
+            Para asuntos legales o preguntas sobre nuestros servicios y términos contractuales, contáctanos.
           </p>
-          <a href="mailto:legal@agency.com" className="text-cyan-400 hover:text-cyan-300 font-semibold text-lg">
-            legal@agency.com
-          </a>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="mailto:contacto@seogrowthers.com" className="text-cyan-400 hover:text-cyan-300 font-semibold text-lg">
+              contacto@seogrowthers.com
+            </a>
+            <Link
+              to="/contacto"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-cyan-500 text-slate-950 font-bold text-xs uppercase tracking-widest hover:bg-cyan-400 transition-all"
+            >
+              <span>Formulario de Contacto</span>
+            </Link>
+          </div>
         </div>
       </div>
     </m.div>

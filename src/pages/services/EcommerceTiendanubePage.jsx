@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
-import InternalLinkingCTA from '@/components/shared/InternalLinkingCTA';
+import InternalLinkingCTA, { RelatedCaseStudiesBlock } from '@/components/shared/InternalLinkingCTA';
 import { trackWhatsAppClick, trackCTAClick } from '@/lib/analytics';
 import {
   ShoppingBag,
@@ -291,6 +291,9 @@ const EcommerceTiendanubePage = () => {
             <ArrowUpRight className="w-4 h-4" />
           </Link>
         </section>
+
+        {/* CASOS DE ÉXITO RELACIONADOS */}
+        <RelatedCaseStudiesBlock cases={['aluvalle']} className="mb-20" />
 
         {/* FAQ SECTION */}
         <section className="mb-20">

@@ -78,8 +78,8 @@ const SuccessCaseSeoPlatform = () => {
   };
 
   const metadata = {
-    title: "Caso de Éxito: Desarrollo de la Plataforma SEO Growthers | SEOGrowthers",
-    description: "Conocé cómo construimos SEO Growthers desde cero: stack de desarrollo Linux, Python, React, Supabase y la metodología de Vibe Coding con Inteligencia Artificial.",
+    title: "Caso Propio: Arquitectura Headless y Agentes Autónomos | SEO Growthers",
+    description: "Detrás del código de SEO Growthers: arquitectura headless con React, Supabase Postgres, scripts en Python y agentes de IA autónomos con 100/100 en Lighthouse.",
     image: "/images/seo-platform-showcase.webp",
     url: "https://seogrowthers.com/services/success-cases/seo-growthers-plataforma-ecosistema"
   };
@@ -517,8 +517,55 @@ const SuccessCaseSeoPlatform = () => {
             </div>
           </m.div>
 
+          {/* Servicios Aplicados en este Caso (Internal Linking Recíproco) */}
+          <div className="mt-16 border-t border-white/10 pt-10">
+            <span className="text-xs uppercase font-mono tracking-widest text-cyan-400 font-bold block mb-2">
+              Servicios Aplicados en este Proyecto
+            </span>
+            <h3 className="text-2xl font-bold font-headline text-white mb-6">
+              Ingeniería y arquitectura que potencian la plataforma
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <Link 
+                to="/services/desarrollo-web-argentina" 
+                className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-cyan-500/40 transition-all group"
+              >
+                <span className="text-xs font-mono uppercase text-cyan-400 font-bold block mb-1">Frontend Headless</span>
+                <h4 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
+                  Desarrollo Web Personalizado
+                </h4>
+                <p className="text-gray-400 text-xs leading-relaxed">
+                  Single Page Application ultraliviana con Vite, Tailwind CSS y rendimiento perfecto 100/100 en Lighthouse.
+                </p>
+              </Link>
+              <Link 
+                to="/services/ia-agentica-agentes" 
+                className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-cyan-500/40 transition-all group"
+              >
+                <span className="text-xs font-mono uppercase text-cyan-400 font-bold block mb-1">IA Avanzada</span>
+                <h4 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
+                  Agentes de IA Autónomos
+                </h4>
+                <p className="text-gray-400 text-xs leading-relaxed">
+                  Agentes de Inteligencia Artificial que auditan, optimizan y estructuran contenidos y metadatos sin fricción manual.
+                </p>
+              </Link>
+              <Link 
+                to="/services/rpa-automatizacion" 
+                className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-cyan-500/40 transition-all group"
+              >
+                <span className="text-xs font-mono uppercase text-cyan-400 font-bold block mb-1">Pipelines de Datos</span>
+                <h4 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
+                  Automatización RPA
+                </h4>
+                <p className="text-gray-400 text-xs leading-relaxed">
+                  Scripts de scraping y procesamiento de feeds con Python que ingieren y publican noticias y recursos en tiempo real.
+                </p>
+              </Link>
+            </div>
+          </div>
         </div>
-        <InternalLinkingCTA variant="services" />
+        <InternalLinkingCTA variant="audit" />
       </section>
     </div>
   );

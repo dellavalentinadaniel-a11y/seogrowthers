@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
 import LeadQualifierForm from '@/components/contact/LeadQualifierForm';
-import InternalLinkingCTA from '@/components/shared/InternalLinkingCTA';
+import InternalLinkingCTA, { RelatedCaseStudiesBlock } from '@/components/shared/InternalLinkingCTA';
 import GrowthPartnerHero from '@/components/marketing/GrowthPartnerHero';
 import GrowthPartnerWorkflow from '@/components/marketing/GrowthPartnerWorkflow';
 import GrowthPartnerFunnelSystem from '@/components/marketing/GrowthPartnerFunnelSystem';
@@ -134,6 +134,10 @@ export default function GrowthPartnerPage() {
 
         <section className="mb-20">
           <GrowthPartnerFinalCTA />
+        </section>
+
+        <section className="mb-20">
+          <RelatedCaseStudiesBlock cases={['aluvalle', 'edv-remolques']} />
         </section>
 
         <section className="mb-20">

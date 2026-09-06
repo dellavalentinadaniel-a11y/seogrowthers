@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
-import InternalLinkingCTA from '@/components/shared/InternalLinkingCTA';
+import InternalLinkingCTA, { RelatedCaseStudiesBlock } from '@/components/shared/InternalLinkingCTA';
 import GoogleBusinessReviews from '@/components/shared/GoogleBusinessReviews';
 import { trackWhatsAppClick, trackCTAClick } from '@/lib/analytics';
 import {
@@ -175,9 +175,9 @@ const LandingPagesPage = () => {
               </div>
 
               <h1 className="font-headline text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-[1.1] tracking-tight">
-                Diseño Web <br />
+                Landing Pages de <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-cyan-400 to-teal-300 drop-shadow-[0_0_20px_rgba(0,219,231,0.3)]">
-                  Landing Page
+                  Alta Conversión y CRO
                 </span>
               </h1>
 
@@ -404,6 +404,9 @@ const LandingPagesPage = () => {
             </div>
           </div>
         </section>
+
+        {/* CASOS DE ÉXITO RELACIONADOS */}
+        <RelatedCaseStudiesBlock cases={['edv-remolques']} className="py-12 mb-20 max-w-5xl mx-auto" />
 
         {/* FAQ SECTION OPTIMIZADA PARA KEYWORDS Y CONVERSIÓN */}
         <section className="py-20 mb-20 max-w-4xl mx-auto">

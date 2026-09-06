@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import ScrollToTop from '@/components/layout/ScrollToTop';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
-import InternalLinkingCTA from '@/components/shared/InternalLinkingCTA';
+import InternalLinkingCTA, { RelatedCaseStudiesBlock } from '@/components/shared/InternalLinkingCTA';
 import LeadQualifierForm from '@/components/contact/LeadQualifierForm';
 import { trackCTAClick } from '@/lib/analytics';
 
@@ -45,20 +45,20 @@ const SeoNeuquenPage = () => {
   return (
     <div className="text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container min-h-screen">
       <Helmet>
-        <title>Agencia SEO en Neuquén | Posicionamiento Web Local | SEO Growthers</title>
-        <meta name="description" content="Agencia SEO en Neuquén Capital. Posicionamos tu negocio en Google Maps y resultados orgánicos. Auditoría gratis + estrategia personalizada. Resultados desde el primer mes." />
+        <title>Agencia SEO en Neuquén | Posicionamiento Web y Google Maps | SEO Growthers</title>
+        <meta name="description" content="Agencia SEO en Neuquén Capital y Alto Valle. Posicionamos tu empresa en el Local Pack de Google Maps y búsquedas orgánicas con ingeniería técnica y resultados medibles." />
         <link rel="canonical" href="https://seogrowthers.com/services/seo-neuquen" />
-        <meta property="og:title" content="Agencia SEO en Neuquén | SEO Growthers" />
-        <meta property="og:description" content="Posicionamos tu negocio en los primeros resultados de Google en Neuquén. SEO local, Google Maps y contenido optimizado." />
+        <meta property="og:title" content="Agencia SEO en Neuquén | Posicionamiento Web Local | SEO Growthers" />
+        <meta property="og:description" content="Posicionamos tu empresa en los primeros lugares de Google en Neuquén y la Patagonia. Auditoría técnica, Google Maps y autoridad digital." />
         <meta property="og:url" content="https://seogrowthers.com/services/seo-neuquen" />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="keywords" content="agencia seo neuquen, seo neuquen, posicionamiento web neuquen, marketing digital neuquen, google maps neuquen" />
+        <meta name="keywords" content="agencia seo neuquen, seo neuquen, posicionamiento web neuquen, marketing digital neuquen, google maps neuquen, seo vaca muerta" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
-          "name": "SEO en Neuquén",
-          "description": "Servicio de posicionamiento web SEO local para empresas en Neuquén Capital y la Patagonia Argentina.",
+          "name": "Servicio de SEO y Posicionamiento Web en Neuquén",
+          "description": "Estrategia integral de posicionamiento SEO local y orgánico para empresas, comercios y prestadores industriales en Neuquén Capital y Patagonia.",
           "provider": {
             "@type": "ProfessionalService",
             "name": "SEO Growthers",
@@ -67,8 +67,13 @@ const SeoNeuquenPage = () => {
             "address": { "@type": "PostalAddress", "addressLocality": "Neuquén Capital", "addressRegion": "Neuquén", "addressCountry": "AR" },
             "geo": { "@type": "GeoCoordinates", "latitude": -38.9516, "longitude": -68.0591 }
           },
-          "areaServed": { "@type": "City", "name": "Neuquén" },
-          "serviceType": "SEO Local"
+          "areaServed": [
+            { "@type": "City", "name": "Neuquén" },
+            { "@type": "City", "name": "Cipolletti" },
+            { "@type": "City", "name": "Plottier" },
+            { "@type": "City", "name": "Añelo" }
+          ],
+          "serviceType": "SEO Local & Posicionamiento Web"
         })}</script>
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
@@ -84,12 +89,12 @@ const SeoNeuquenPage = () => {
 
         {/* Hero */}
         <section className="mb-20 text-center">
-          <span className="font-label text-xs tracking-[0.2em] text-primary uppercase mb-4 block">SEO Local · Neuquén Capital</span>
+          <span className="font-label text-xs tracking-[0.2em] text-primary uppercase mb-4 block">SEO Local & Estrategia Regional · Neuquén Capital</span>
           <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold text-on-surface tracking-tight mb-6">
-            Agencia <span className="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">SEO en Neuquén</span>
+            Posicionamiento Web y Estrategia <span className="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">SEO en Neuquén & Patagonia</span>
           </h1>
           <p className="max-w-3xl mx-auto text-on-surface-variant text-lg md:text-xl leading-relaxed mb-10">
-            Posicionamos tu negocio en los primeros resultados de Google. Más visibilidad, más clientes, más ventas. Estrategia SEO local diseñada para empresas de Neuquén y la Patagonia.
+            Conectamos tu empresa con clientes reales en Neuquén, Cipolletti, Plottier y todo el Alto Valle. Una metodología de posicionamiento orgánico orientada a intención transaccional para liderar Google y Google Maps sin depender exclusivamente del gasto continuo en pauta.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
@@ -97,14 +102,14 @@ const SeoNeuquenPage = () => {
               onClick={() => trackCTAClick('seo_neuquen_hero', '/auditoria-seo-gratis')}
               className="px-8 py-4 bg-primary text-on-primary font-bold rounded-xl text-sm tracking-wider hover:shadow-[0_0_20px_rgba(0,229,255,0.3)] transition-all"
             >
-              Auditoría SEO Gratis
+              Auditoría SEO Gratis en 48hs
             </Link>
             <Link
               to="/contact"
               onClick={() => trackCTAClick('seo_neuquen_hero', '/contact')}
               className="px-8 py-4 border border-primary/30 text-primary font-bold rounded-xl text-sm tracking-wider hover:bg-primary/10 transition-all"
             >
-              Hablar con un Experto
+              Hablar con un Especialista
             </Link>
           </div>
         </section>
@@ -112,10 +117,10 @@ const SeoNeuquenPage = () => {
         {/* Stats */}
         <section className="mb-20 grid grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            { value: "+300%", label: "Aumento de tráfico promedio" },
-            { value: "48hs", label: "Tiempo de auditoría" },
-            { value: "Top 5", label: "Posiciones en Google Maps" },
-            { value: "4.9★", label: "Satisfacción de clientes" },
+            { value: "+300%", label: "Aumento de tráfico orgánico medio" },
+            { value: "48hs", label: "Entrega de diagnóstico técnico" },
+            { value: "Top #1-3", label: "Posiciones en Google Maps" },
+            { value: "3.8x", label: "Retorno sobre inversión estimado" },
           ].map((stat) => (
             <div key={stat.label} className="text-center p-6 rounded-2xl bg-surface-container-low border border-outline-variant/10">
               <p className="font-headline text-3xl md:text-4xl font-bold text-primary mb-2">{stat.value}</p>
@@ -124,13 +129,33 @@ const SeoNeuquenPage = () => {
           ))}
         </section>
 
+        {/* Contexto Regional de Neuquén */}
+        <section className="mb-20 p-8 md:p-12 rounded-[2.5rem] bg-gradient-to-br from-surface-container-low to-surface-variant/20 border border-outline-variant/10">
+          <div className="max-w-4xl mx-auto space-y-6">
+            <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold block">
+              El Contexto de Mercado en la Patagonia
+            </span>
+            <h2 className="font-headline text-2xl md:text-4xl font-bold text-on-surface">
+              ¿Por qué el SEO en Neuquén requiere una estrategia técnica especializada?
+            </h2>
+            <div className="space-y-4 text-on-surface-variant leading-relaxed text-sm md:text-base">
+              <p>
+                El ecosistema comercial de Neuquén Capital y el Alto Valle se distingue del resto del país por un dinamismo acelerado impulsado por el polo energético de Vaca Muerta, el sector logístico, la construcción y los servicios corporativos de alta demanda. Este crecimiento genera una intensa competencia por captar la atención de compradores corporativos y consumidores finales.
+              </p>
+              <p>
+                Sin embargo, la mayoría de los sitios web locales sufren de tres graves limitaciones: tiempos de carga excesivos en conexiones móviles 4G/5G, fichas de Google Business Profile incompletas o sin optimización de categorías primarias, y contenido genérico sin intención de búsqueda geo-localizada. Nuestra propuesta transforma tu presencia web en un motor de captación automatizado, asegurando que cuando una empresa o usuario busque tus servicios en Neuquén, aparezcas en el primer bloque visible.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Benefits Grid */}
         <section className="mb-20">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-on-surface text-center mb-4">
             ¿Qué incluye nuestro servicio de SEO en Neuquén?
           </h2>
           <p className="text-on-surface-variant text-center max-w-2xl mx-auto mb-12">
-            Un servicio integral que cubre todos los pilares del posicionamiento web local.
+            Un despliegue integral de ingeniería técnica y optimización on-page que cubre cada factor de ranking del algoritmo de Google.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {benefits.map((b) => (
@@ -143,34 +168,127 @@ const SeoNeuquenPage = () => {
           </div>
         </section>
 
-        {/* Process */}
+        {/* Metodología Técnica en 4 Fases */}
         <section className="mb-20">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-on-surface text-center mb-12">
-            Nuestro proceso de trabajo
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-            {[
-              { step: "01", title: "Auditoría", desc: "Analizamos tu sitio, competencia y oportunidades de mercado local." },
-              { step: "02", title: "Estrategia", desc: "Diseñamos un plan SEO personalizado con keywords y objetivos claros." },
-              { step: "03", title: "Ejecución", desc: "Implementamos mejoras técnicas, contenido optimizado y linkbuilding local." },
-              { step: "04", title: "Resultados", desc: "Medimos, reportamos y optimizamos continuamente para maximizar el ROI." },
-            ].map((p) => (
-              <div key={p.step} className="text-center p-6">
-                <span className="font-headline text-5xl font-bold text-primary/20 block mb-4">{p.step}</span>
-                <h3 className="font-headline font-bold text-on-surface mb-2">{p.title}</h3>
-                <p className="text-on-surface-variant text-sm">{p.desc}</p>
-              </div>
-            ))}
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold block mb-2">
+              Ruta de Posicionamiento Comprobada
+            </span>
+            <h2 className="font-headline text-3xl md:text-4xl font-bold text-on-surface">
+              Nuestra metodología paso a paso para liderar las SERPs locales
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="p-8 rounded-3xl bg-surface-container-low border border-outline-variant/10">
+              <span className="text-xs font-mono uppercase text-primary font-bold tracking-wider block mb-2">Fase 01</span>
+              <h3 className="text-xl font-bold text-on-surface mb-3">Auditoría Técnica y Crawl Budget</h3>
+              <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
+                Inspeccionamos arquitectura web, indexación en Google Search Console, presupuesto de rastreo y Core Web Vitals (LCP, INP, CLS). Resolvemos errores 404, cadenas de redirecciones 301, bloqueos por robots.txt y canibalización de palabras clave.
+              </p>
+              <ul className="text-xs text-on-surface-variant/80 space-y-1.5 list-disc pl-4">
+                <li>Medición de TTFB (Time to First Byte) en servidores locales</li>
+                <li>Validación de marcado Schema.org JSON-LD para empresas patagónicas</li>
+                <li>Optimización de sitemaps XML y jerarquía interna de enlaces</li>
+              </ul>
+            </div>
+            <div className="p-8 rounded-3xl bg-surface-container-low border border-outline-variant/10">
+              <span className="text-xs font-mono uppercase text-primary font-bold tracking-wider block mb-2">Fase 02</span>
+              <h3 className="text-xl font-bold text-on-surface mb-3">Dominio de Google Business Profile (Maps)</h3>
+              <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
+                El 78% de las búsquedas locales concluyen en una llamada o visita física. Auditamos tu perfil de Google Maps, categorización primaria y secundaria, consistencia de datos NAP (Name, Address, Phone) y automatizamos la estrategia de reseñas verificadas.
+              </p>
+              <ul className="text-xs text-on-surface-variant/80 space-y-1.5 list-disc pl-4">
+                <li>Alineación de geolocalización precisa con radio de cobertura real</li>
+                <li>Fotografías georreferenciadas y catálogos de servicios actualizados</li>
+                <li>Estrategia de respuesta con palabras clave semánticas en reviews</li>
+              </ul>
+            </div>
+            <div className="p-8 rounded-3xl bg-surface-container-low border border-outline-variant/10">
+              <span className="text-xs font-mono uppercase text-primary font-bold tracking-wider block mb-2">Fase 03</span>
+              <h3 className="text-xl font-bold text-on-surface mb-3">Arquitectura de Contenidos Geo-Segmentados</h3>
+              <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
+                Diseñamos clusters temáticos que atacan la intención de búsqueda de decisores locales. Creamos páginas de servicio y publicaciones técnicas que posicionan por términos clave con alta intención comercial en Neuquén y ciudades vecinas.
+              </p>
+              <ul className="text-xs text-on-surface-variant/80 space-y-1.5 list-disc pl-4">
+                <li>Investigación de palabras clave con volumen y dificultad regional</li>
+                <li>Contenido estructurado que responde directamente consultas frecuentes</li>
+                <li>Estructura de encabezados H1-H3 optimizada sin sobreoptimización</li>
+              </ul>
+            </div>
+            <div className="p-8 rounded-3xl bg-surface-container-low border border-outline-variant/10">
+              <span className="text-xs font-mono uppercase text-primary font-bold tracking-wider block mb-2">Fase 04</span>
+              <h3 className="text-xl font-bold text-on-surface mb-3">Autoridad Digital y Linkbuilding Ético</h3>
+              <p className="text-on-surface-variant text-sm leading-relaxed mb-4">
+                La confianza de dominio es el pilar que consolida el ranking a largo plazo. Gestionamos menciones editoriales, enlaces de calidad en portales de noticias de la región patagónica y colaboraciones B2B con alta relevancia temática.
+              </p>
+              <ul className="text-xs text-on-surface-variant/80 space-y-1.5 list-disc pl-4">
+                <li>Inclusión en directorios empresariales e industriales verificados</li>
+                <li>Artículos de prensa y notas de autoridad sectorial</li>
+                <li>Monitorización constante de backlinks tóxicos y desautorización</li>
+              </ul>
+            </div>
           </div>
         </section>
+
+        {/* Tabla Comparativa: SEO vs Pauta Tradicional */}
+        <section className="mb-20">
+          <div className="text-center max-w-2xl mx-auto mb-10">
+            <h2 className="font-headline text-3xl font-bold text-on-surface mb-3">
+              SEO Orgánico vs Publicidad Paga en Redes
+            </h2>
+            <p className="text-on-surface-variant text-sm">
+              Descubrí por qué el SEO es el activo con mayor retorno acumulativo para tu empresa.
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-sm border-collapse rounded-2xl overflow-hidden bg-surface-container-low border border-outline-variant/10">
+              <thead>
+                <tr className="border-b border-outline-variant/15 bg-surface-variant/30 text-on-surface font-headline font-bold">
+                  <th className="p-4">Criterio</th>
+                  <th className="p-4 text-primary">SEO con SEO Growthers</th>
+                  <th className="p-4 text-slate-400">Pauta Publicitaria en Redes</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-outline-variant/10 text-on-surface-variant">
+                <tr>
+                  <td className="p-4 font-semibold text-on-surface">Intención del usuario</td>
+                  <td className="p-4 text-primary font-medium">Búsqueda activa (necesita contratar ya)</td>
+                  <td className="p-4">Interrupción pasiva en feed de ocio</td>
+                </tr>
+                <tr>
+                  <td className="p-4 font-semibold text-on-surface">Permanencia del tráfico</td>
+                  <td className="p-4 text-primary font-medium">Activo propio permanente las 24hs</td>
+                  <td className="p-4">Cae a 0 al pausar la inversión económica</td>
+                </tr>
+                <tr>
+                  <td className="p-4 font-semibold text-on-surface">Costo por lead en el tiempo</td>
+                  <td className="p-4 text-primary font-medium">Disminuye exponencialmente mes a mes</td>
+                  <td className="p-4">Aumenta continuamente por inflación de subasta</td>
+                </tr>
+                <tr>
+                  <td className="p-4 font-semibold text-on-surface">Credibilidad y confianza</td>
+                  <td className="p-4 text-primary font-medium">Alta: percepción de líder de mercado</td>
+                  <td className="p-4">Media: etiqueta de anuncio patrocinado</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        {/* Casos de Éxito Relacionados (Internal Linking Obligatorio) */}
+        <RelatedCaseStudiesBlock 
+          cases={['aluvalle', 'seo-platform']} 
+          title="Casos de Éxito con Estrategia SEO"
+          subtitle="Conocé cómo multiplicamos el tráfico y la visibilidad de empresas patagónicas con metodologías probadas."
+        />
 
         {/* Formulario de Calificación */}
         <section className="mb-20 max-w-4xl mx-auto" id="presupuesto-seo">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-on-surface text-center mb-4">
-            Solicita tu Presupuesto SEO Personalizado
+            Solicitá tu Presupuesto SEO Personalizado
           </h2>
           <p className="text-on-surface-variant text-center max-w-xl mx-auto mb-10 text-sm">
-            Completa los detalles de tu sitio web y un consultor SEO senior evaluará tu proyecto para enviarte un plan estratégico de visibilidad en Google.
+            Completá los detalles de tu sitio web y un consultor SEO senior evaluará tu proyecto para enviarte un plan estratégico de visibilidad en Google en menos de 24 horas hábiles.
           </p>
           <LeadQualifierForm initialService="seo" />
         </section>

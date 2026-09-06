@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
-import InternalLinkingCTA from '@/components/shared/InternalLinkingCTA';
+import InternalLinkingCTA, { RelatedCaseStudiesBlock } from '@/components/shared/InternalLinkingCTA';
 import LeadQualifierForm from '@/components/contact/LeadQualifierForm';
 import GoogleBusinessReviews from '@/components/shared/GoogleBusinessReviews';
 import SocialReelsCarousel from '@/components/carousels/SocialReelsCarousel';
@@ -655,6 +655,9 @@ const MarketingDigitalPage = () => {
         <div className="mb-32">
           <GoogleBusinessReviews />
         </div>
+
+        {/* Casos de Éxito Relacionados */}
+        <RelatedCaseStudiesBlock cases={['edv-remolques', 'aluvalle']} className="mb-32" />
 
         {/* FAQ Section */}
         <section className="mb-32">

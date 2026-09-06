@@ -26,8 +26,8 @@ const SuccessCaseAluvalle = () => {
   ];
 
   const metadata = {
-    title: "Aluvalle: Transformación Digital e Impacto SEO | SEOGrowthers",
-    description: "Descubre cómo SEOGrowthers transformó la presencia digital de Aluvalle, logrando un aumento del 300% en tráfico orgánico y optimizando sus Core Web Vitals.",
+    title: "Caso Aluvalle: +300% de Tráfico Orgánico y Web Vitals | SEO Growthers",
+    description: "Descubre cómo SEOGrowthers transformó la presencia digital de Aluvalle: +300% en tráfico orgánico, LCP de 1.1s y tasa de conversión récord de 0.5% a 3.8%.",
     image: "/images/aluvalle-case.webp",
     url: "https://seogrowthers.com/services/success-cases/aluvalle-transformacion-digital"
   };
@@ -227,8 +227,56 @@ const SuccessCaseAluvalle = () => {
               </a>
             </div>
           </m.div>
+
+          {/* Servicios Aplicados en este Caso (Internal Linking Recíproco) */}
+          <div className="mt-16 border-t border-white/10 pt-10">
+            <span className="text-xs uppercase font-mono tracking-widest text-cyan-400 font-bold block mb-2">
+              Servicios Aplicados en este Caso
+            </span>
+            <h3 className="text-2xl font-bold font-headline text-white mb-6">
+              Soluciones que hicieron posible la escala de Aluvalle
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <Link 
+                to="/services/seo-neuquen" 
+                className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-cyan-500/40 transition-all group"
+              >
+                <span className="text-xs font-mono uppercase text-cyan-400 font-bold block mb-1">Pilar SEO</span>
+                <h4 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
+                  SEO en Neuquén & Patagonia
+                </h4>
+                <p className="text-gray-400 text-xs leading-relaxed">
+                  Estrategia de posicionamiento local orgánico y Google Maps que multiplicó las consultas en Neuquén y Alto Valle.
+                </p>
+              </Link>
+              <Link 
+                to="/services/desarrollo-web-argentina" 
+                className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-cyan-500/40 transition-all group"
+              >
+                <span className="text-xs font-mono uppercase text-cyan-400 font-bold block mb-1">Ingeniería Web</span>
+                <h4 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
+                  Desarrollo Web Personalizado
+                </h4>
+                <p className="text-gray-400 text-xs leading-relaxed">
+                  Arquitectura web ultrarrápida con Core Web Vitals en verde y catálogo de productos interactivo.
+                </p>
+              </Link>
+              <Link 
+                to="/services/web-corporativa" 
+                className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-cyan-500/40 transition-all group"
+              >
+                <span className="text-xs font-mono uppercase text-cyan-400 font-bold block mb-1">Identidad Corporativa</span>
+                <h4 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
+                  Diseño Web Corporativo
+                </h4>
+                <p className="text-gray-400 text-xs leading-relaxed">
+                  Estructuración de autoridad de marca institucional para arquitectos, constructoras y clientes residenciales.
+                </p>
+              </Link>
+            </div>
+          </div>
         </div>
-        <InternalLinkingCTA variant="services" />
+        <InternalLinkingCTA variant="audit" />
       </section>
     </div>
   );

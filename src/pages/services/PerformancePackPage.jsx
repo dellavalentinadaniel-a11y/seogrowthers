@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
 import LeadQualifierForm from '@/components/contact/LeadQualifierForm';
-import InternalLinkingCTA from '@/components/shared/InternalLinkingCTA';
+import InternalLinkingCTA, { RelatedCaseStudiesBlock } from '@/components/shared/InternalLinkingCTA';
 import PerformancePackHeroAnimated from '@/components/marketing/PerformancePackHeroAnimated';
 import PerformancePackWorkflow from '@/components/marketing/PerformancePackWorkflow';
 import PerformancePackFunnelSystem from '@/components/marketing/PerformancePackFunnelSystem';
@@ -357,6 +357,11 @@ export default function PerformancePackPage() {
         {/* SECTION 7: FINAL CTA BANNER */}
         <section className="mb-20">
           <PerformancePackFinalCTA />
+        </section>
+
+        {/* CASOS DE ÉXITO RELACIONADOS */}
+        <section className="mb-20">
+          <RelatedCaseStudiesBlock cases={['edv-remolques']} />
         </section>
 
         {/* SECTION 8: FAQ ACCORDION (SEO LOCAL & AEO 2026) */}

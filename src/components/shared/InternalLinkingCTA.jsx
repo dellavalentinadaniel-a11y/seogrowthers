@@ -168,4 +168,121 @@ export const RelatedServicesBlock = ({ currentPath = '' }) => {
   );
 };
 
+export const RelatedCaseStudiesBlock = ({ cases = ['aluvalle', 'inmofuture'], title = 'Casos de Éxito Relacionados', subtitle = 'Resultados tangibles y métricas auditables de proyectos que escalamos.' }) => {
+  const caseStudiesData = {
+    'aluvalle': {
+      title: 'Aluvalle: Transformación Digital e Impacto SEO',
+      client: 'Aluvalle Carpintería de Aluminio',
+      desc: 'Rediseño de alta ingeniería y SEO local que multiplicó el tráfico orgánico y optimizó Core Web Vitals en la Patagonia.',
+      metric: '+300%',
+      metricLabel: 'Tráfico Orgánico',
+      submetric: 'Conversión: 0.5% → 3.8%',
+      to: '/services/success-cases/aluvalle-transformacion-digital',
+      tag: 'SEO Local & Web'
+    },
+    'inmofuture': {
+      title: 'InmoFuture: Plataforma PropTech de Alto Rendimiento',
+      client: 'InmoFuture Real Estate',
+      desc: 'Desarrollo de plataforma inmobiliaria con filtrado reactivo, sincronización CRM y automatización de captación de leads.',
+      metric: '+420%',
+      metricLabel: 'Consultas Activas',
+      submetric: 'Velocidad de carga < 0.9s',
+      to: '/services/success-cases/inmofuture-plataforma-inmobiliaria',
+      tag: 'Apps & Automatización'
+    },
+    'edv-remolques': {
+      title: 'EDV Remolques: Captación Táctica y Conversión B2B',
+      client: 'EDV Remolques Industriales',
+      desc: 'Estrategia integral de Landing Page de alta conversión combinada con Performance Pack de Google y Meta Ads para el sector logístico.',
+      metric: '+180%',
+      metricLabel: 'Leads Calificados B2B',
+      submetric: 'Costo por adquisición -42%',
+      to: '/services/success-cases/edv-remolques-tactica-logistica',
+      tag: 'Google Ads & CRO'
+    },
+    'seo-platform': {
+      title: 'SEO Growthers: Ecosistema Headless y Agentes IA',
+      client: 'Plataforma Propia',
+      desc: 'Arquitectura web ultrarrápida diseñada desde cero con agentes de inteligencia artificial y auditoría SEO automatizada.',
+      metric: '100/100',
+      metricLabel: 'Score Core Web Vitals',
+      submetric: 'Indexación en < 24hs',
+      to: '/services/success-cases/seo-growthers-plataforma-ecosistema',
+      tag: 'Headless & IA Agéntica'
+    }
+  };
+
+  const selectedCases = cases.map(k => caseStudiesData[k]).filter(Boolean);
+
+  if (selectedCases.length === 0) return null;
+
+  return (
+    <div className="my-20 border-t border-white/10 pt-12">
+      <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+        <div>
+          <span className="font-mono text-xs uppercase tracking-widest text-cyan-400 font-bold block mb-2">
+            Métricas Verificadas
+          </span>
+          <h3 className="font-headline text-2xl md:text-3xl font-extrabold text-white">
+            {title}
+          </h3>
+          <p className="text-slate-400 text-sm mt-1 max-w-xl">
+            {subtitle}
+          </p>
+        </div>
+        <Link 
+          to="/services/success-cases" 
+          className="text-xs uppercase tracking-wider font-bold text-cyan-400 hover:text-cyan-300 flex items-center gap-1.5 transition-colors self-start md:self-auto"
+        >
+          <span>Ver todos los casos</span>
+          <span className="material-symbols-outlined text-sm">arrow_forward</span>
+        </Link>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {selectedCases.map((cs) => (
+          <Link
+            key={cs.to}
+            to={cs.to}
+            onClick={() => trackCTAClick('related_case_study', cs.to)}
+            className="group relative p-7 rounded-[2rem] border border-white/10 hover:border-cyan-500/40 bg-gradient-to-b from-[#0d0e17]/90 to-[#07080d]/90 hover:from-[#111320] hover:to-[#0a0d18] transition-all duration-500 shadow-[0_10px_30px_rgba(0,0,0,0.4)] flex flex-col justify-between"
+          >
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <span className="text-[10px] uppercase font-mono tracking-widest px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 font-bold">
+                  {cs.tag}
+                </span>
+                <span className="text-slate-500 text-xs font-mono">{cs.client}</span>
+              </div>
+              <h4 className="font-headline text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
+                {cs.title}
+              </h4>
+              <p className="text-slate-400 text-xs leading-relaxed mb-6 font-light">
+                {cs.desc}
+              </p>
+            </div>
+
+            <div className="pt-4 border-t border-white/5 flex items-center justify-between">
+              <div>
+                <span className="text-2xl font-black text-white font-headline tracking-tight">
+                  {cs.metric}
+                </span>
+                <span className="block text-[10px] uppercase font-mono tracking-wider text-cyan-400 font-semibold">
+                  {cs.metricLabel}
+                </span>
+                <span className="block text-[11px] text-slate-400 font-sans mt-0.5">
+                  {cs.submetric}
+                </span>
+              </div>
+              <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/5 group-hover:bg-cyan-500 group-hover:text-black text-cyan-400 transition-all duration-300">
+                <span className="material-symbols-outlined text-sm">arrow_forward</span>
+              </span>
+            </div>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+};
+
 export default InternalLinkingCTA;

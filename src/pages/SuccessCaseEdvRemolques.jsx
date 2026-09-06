@@ -26,8 +26,8 @@ const SuccessCaseEdvRemolques = () => {
   ];
 
   const metadata = {
-    title: "EDV Remolques: Carga Ultra Rápida y Conversión Táctica | SEOGrowthers",
-    description: "Conocé cómo transformamos a EDV Remolques en Neuquén. Landing page de alto rendimiento, optimización extrema de conversiones y 10/10 en Google Ads.",
+    title: "Caso EDV Remolques: Captación Táctica y Conversión B2B | SEO Growthers",
+    description: "Descubre cómo escalamos EDV Remolques en Neuquén: Landing page de alta conversión, 10/10 en Quality Score de Google Ads y tasa de conversión del 6.4%.",
     image: "/images/edv-remolques-hero.webp",
     url: "https://seogrowthers.com/services/success-cases/edv-remolques-tactica-logistica"
   };
@@ -262,8 +262,56 @@ const SuccessCaseEdvRemolques = () => {
               </a>
             </div>
           </m.div>
+
+          {/* Servicios Aplicados en este Caso (Internal Linking Recíproco) */}
+          <div className="mt-16 border-t border-white/10 pt-10">
+            <span className="text-xs uppercase font-mono tracking-widest text-yellow-400 font-bold block mb-2">
+              Servicios Aplicados en este Caso
+            </span>
+            <h3 className="text-2xl font-bold font-headline text-white mb-6">
+              Servicios que impulsaron los resultados de EDV Remolques
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <Link 
+                to="/services/performance-pack" 
+                className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-yellow-400/40 transition-all group"
+              >
+                <span className="text-xs font-mono uppercase text-yellow-400 font-bold block mb-1">Pauta & Conversión</span>
+                <h4 className="text-lg font-bold text-white group-hover:text-yellow-300 transition-colors mb-2">
+                  Performance Pack
+                </h4>
+                <p className="text-gray-400 text-xs leading-relaxed">
+                  Google Ads con 10/10 en Quality Score, segmentación geográfica en Neuquén y captación continua de llamadas de auxilio.
+                </p>
+              </Link>
+              <Link 
+                to="/services/landing-pages" 
+                className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-yellow-400/40 transition-all group"
+              >
+                <span className="text-xs font-mono uppercase text-yellow-400 font-bold block mb-1">Diseño Web Táctico</span>
+                <h4 className="text-lg font-bold text-white group-hover:text-yellow-300 transition-colors mb-2">
+                  Diseño de Landing Pages
+                </h4>
+                <p className="text-gray-400 text-xs leading-relaxed">
+                  Landing page ultrarrápida (LCP 0.7s) con botones flotantes de WhatsApp y llamada directa para situaciones de auxilio.
+                </p>
+              </Link>
+              <Link 
+                to="/services/marketing-digital" 
+                className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-yellow-400/40 transition-all group"
+              >
+                <span className="text-xs font-mono uppercase text-yellow-400 font-bold block mb-1">Estrategia Global</span>
+                <h4 className="text-lg font-bold text-white group-hover:text-yellow-300 transition-colors mb-2">
+                  Marketing Digital
+                </h4>
+                <p className="text-gray-400 text-xs leading-relaxed">
+                  Estrategia de embudo comercial enfocado en reducir el costo por adquisición (CPA) y maximizar el retorno de inversión.
+                </p>
+              </Link>
+            </div>
+          </div>
         </div>
-        <InternalLinkingCTA variant="services" />
+        <InternalLinkingCTA variant="audit" />
       </section>
     </div>
   );

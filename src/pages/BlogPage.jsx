@@ -288,27 +288,35 @@ const BlogPage = () => {
             <RecentArticlesCarousel title="Destacados del Blog" subtitle="EXPLORA LO ÚLTIMO" />
           )}
 
-          {activeTab === 'noticias' && (
-            <div className="text-center mb-16">
-              <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold text-white mb-6">
-                Nuestro <span className="text-cyan-400">Blog</span>
-              </h1>
-              
-              {session && (
-                <div className="flex justify-center mb-6">
-                  <Link to="/forum">
-                    <Button className="bg-cyan-500 hover:bg-cyan-600 text-[#0C0D0D] font-bold px-6 py-6 rounded-xl flex items-center gap-2 shadow-[0_0_20px_rgba(0,229,255,0.3)] transition-all hover:scale-105 active:scale-95">
-                      <MessageSquare size={20} />
-                      Iniciar Debate en el Foro
-                    </Button>
-                  </Link>
-                </div>
+          <div className="text-center mb-16">
+            <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold text-white mb-6">
+              {activeTab === 'noticias' ? (
+                <>Nuestro <span className="text-cyan-400">Blog</span></>
+              ) : activeTab === 'foro' ? (
+                <>Foro de la <span className="text-cyan-400">Comunidad</span></>
+              ) : (
+                <>Reseñas y <span className="text-cyan-400">Opiniones</span></>
               )}
-              <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-                Ideas, tutoriales y noticias sobre el mundo del desarrollo de software y la transformación digital.
-              </p>
-            </div>
-          )}
+            </h1>
+            
+            {session && activeTab === 'noticias' && (
+              <div className="flex justify-center mb-6">
+                <Link to="/forum">
+                  <Button className="bg-cyan-500 hover:bg-cyan-600 text-[#0C0D0D] font-bold px-6 py-6 rounded-xl flex items-center gap-2 shadow-[0_0_20px_rgba(0,229,255,0.3)] transition-all hover:scale-105 active:scale-95">
+                    <MessageSquare size={20} />
+                    Iniciar Debate en el Foro
+                  </Button>
+                </Link>
+              </div>
+            )}
+            <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+              {activeTab === 'noticias'
+                ? "Ideas, tutoriales y noticias sobre el mundo del desarrollo de software y la transformación digital."
+                : activeTab === 'foro'
+                  ? "Espacio de debate e intercambio técnico con la comunidad de especialistas."
+                  : "Experiencias reales de empresas y clientes que escalaron sus operaciones con nosotros."}
+            </p>
+          </div>
 
           {activeTab === 'noticias' ? (
             <div className="flex flex-col md:flex-row gap-8 mb-12 items-start">

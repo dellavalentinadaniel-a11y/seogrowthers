@@ -1,5 +1,6 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
+import { Link } from 'react-router-dom';
 import { m } from 'framer-motion';
 import { Shield, Lock, Eye, FileText, Database } from 'lucide-react';
 
@@ -33,8 +34,9 @@ const Privacy = () => {
       className="min-h-screen pt-32 pb-20"
     >
       <Helmet>
-        <title>Política de Privacidad - AGENCY</title>
-        <meta name="description" content="Política de privacidad y protección de datos de AGENCY." />
+        <title>Política de Privacidad y Protección de Datos | SEO Growthers</title>
+        <meta name="description" content="Conocé la política de privacidad y protección de datos personales de SEO Growthers conforme a las normativas vigentes." />
+        <link rel="canonical" href="https://seogrowthers.com/privacidad" />
       </Helmet>
 
       <div className="container mx-auto px-6 max-w-4xl">
@@ -49,7 +51,7 @@ const Privacy = () => {
 
         <Section icon={Shield} title="Introducción">
           <p>
-            En AGENCY, nos tomamos muy en serio la privacidad de tus datos. Esta política describe cómo recopilamos, 
+            En SEO Growthers, nos tomamos muy en serio la privacidad de tus datos. Esta política describe cómo recopilamos, 
             usamos y protegemos tu información personal cuando visitas nuestro sitio web o utilizas nuestros servicios.
           </p>
           <p>
@@ -102,13 +104,21 @@ const Privacy = () => {
         </Section>
 
         <div className="mt-16 p-8 bg-slate-900 border border-slate-800 rounded-2xl text-center">
-          <h3 className="text-2xl font-bold text-white mb-4">¿Tienes preguntas?</h3>
+          <h3 className="text-2xl font-bold text-white mb-4">¿Tienes dudas sobre tus datos?</h3>
           <p className="text-gray-400 mb-6">
-            Si tienes alguna duda sobre nuestra política de privacidad, no dudes en contactarnos.
+            Si tienes alguna duda sobre nuestra política de privacidad o el tratamiento de tus datos, estamos a tu disposición.
           </p>
-          <a href="mailto:privacidad@agency.com" className="text-cyan-400 hover:text-cyan-300 font-semibold text-lg">
-            privacidad@agency.com
-          </a>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="mailto:contacto@seogrowthers.com" className="text-cyan-400 hover:text-cyan-300 font-semibold text-lg">
+              contacto@seogrowthers.com
+            </a>
+            <Link
+              to="/contacto"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-cyan-500 text-slate-950 font-bold text-xs uppercase tracking-widest hover:bg-cyan-400 transition-all"
+            >
+              <span>Contactar con el Equipo</span>
+            </Link>
+          </div>
         </div>
       </div>
     </m.div>

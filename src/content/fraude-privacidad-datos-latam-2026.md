@@ -35,11 +35,27 @@ Aquí está la verdadera controversia. Le exigimos privacidad a las empresas, pe
 
 Cada vez que un padrón electoral o una base de datos de licencias de conducir se filtra en la *Deep Web* (y pasa más seguido de lo que te dicen), el Estado se encoge de hombros. En Latam, el mayor desafío no es solo el hacker ruso; es el funcionario que deja la contraseña escrita en un post-it.
 
+### Filtraciones Masivas: El Registro del Desastre Regional
+
+Los antecedentes en América Latina demuestran una vulnerabilidad estructural:
+* **Argentina:** Filtraciones masivas del Registro Nacional de las Personas (RENAPER) y de registros de conducir nacionales que expusieron fotos, firmas digitales y domicilios de millones de ciudadanos en foros de hacking como BreachForums.
+* **México:** La filtración de millones de registros del Instituto Nacional Electoral (INE) alojados en servidores de Amazon Web Services sin cifrar ni contraseñas de acceso básicas.
+* **Colombia y Chile:** Incidentes recurrentes en prestadores de salud pública y cajas de compensación donde historias clínicas confidenciales terminaron indexadas en buscadores abiertos por malas configuraciones de permisos.
+
 ### La IA y el colonialismo de datos
 Estamos alimentando algoritmos globales con datos locales. Las grandes potencias usan a Latinoamérica como un laboratorio de pruebas barato. Probamos sistemas de reconocimiento facial en el transporte público que fallan con pieles morenas, y lo aceptamos bajo la promesa de "seguridad". 
 
 1.  **Derechos de adorno:** El derecho al olvido o a la rectificación en Latam es un laberinto judicial que solo pueden navegar los que tienen plata para abogados.
 2.  **El costo de la ignorancia:** Mientras no entendamos que nuestra fecha de nacimiento y hábitos de consumo son el petróleo del siglo XXI, seguiremos regalando el tanque lleno.
+3.  **Seguridad por Diseño (Privacy by Design):** Si liderás un negocio digital, tu deber ético y comercial es construir infraestructura con cifrado de punto a punto, autenticación multifactor (MFA) obligatoria y arquitecturas modernas basadas en microservicios y bases de datos aisladas. Conocé cómo estructuramos [plataformas de software y aplicaciones seguras](/services/apps-software) para proteger los activos de tu empresa.
+
+### Preguntas Frecuentes sobre Privacidad de Datos en Latam (FAQ)
+
+#### ¿Qué regulaciones aplican para el tratamiento de datos en Argentina y la región?
+En Argentina rige la Ley 25.326 de Protección de los Datos Personales (bajo la órbita de la AAIP), actualmente en proceso de actualización hacia estándares equivalentes al RGPD europeo. En Brasil opera la Lei Geral de Proteção de Dados (LGPD) con sanciones severas, mientras que en México la supervisión recae sobre el INAI. Las empresas que operen internacionalmente deben adoptar los estándares del RGPD para evitar bloqueos transfronterizos de datos.
+
+#### ¿Cómo puede una pyme protegerse de filtraciones accidentales?
+Implementando el principio de mínimo privilegio (los empleados solo acceden a los datos estrictamente necesarios para su función), encriptando bases de datos en reposo y en tránsito, realizando auditorías periódicas de vulnerabilidades y capacitando al personal contra ataques de phishing e ingeniería social.
 
 ***
 
@@ -47,4 +63,4 @@ Estamos alimentando algoritmos globales con datos locales. Las grandes potencias
 ¿Sentís que tenés algún control real sobre tu sombra digital o ya tiraste la toalla? Queremos leer tu bronca (o tu esperanza) abajo en los comentarios.
 
 ### Cierre fuerte
-La protección de datos en Latinoamérica no se va a solucionar con una nueva ley escrita en lenguaje técnico que nadie entiende. Se soluciona cuando entendamos que **privacidad no es tener algo que ocultar, sino tener algo que proteger**. En 2026, si no exigís tus derechos, no sos un ciudadano digital; sos simplemente el combustible de un algoritmo que otro está cobrando.
+La protección de datos en Latinoamérica no se va a solucionar con una nueva ley escrita en lenguaje técnico que nadie entiende. Se soluciona cuando entendamos que **privacidad no es tener algo que ocultar, sino tener algo que proteger**. En 2026, si no exigís tus derechos, no sos un ciudadano digital; sos simplemente el combustible de un algoritmo que otro está cobrando. Si buscás desarrollar un sitio web corporativo blindado contra vulnerabilidades, conocé nuestro servicio de [desarrollo web profesional](/services/desarrollo-web).

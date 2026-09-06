@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
-import InternalLinkingCTA from '@/components/shared/InternalLinkingCTA';
+import InternalLinkingCTA, { RelatedCaseStudiesBlock } from '@/components/shared/InternalLinkingCTA';
 import { trackWhatsAppClick } from '@/lib/analytics';
 
 const faqs = [
@@ -146,6 +146,9 @@ const NoCodePage = () => {
             <p className="text-on-surface font-bold text-lg">"El sistema lo detecta, lo carga, lo avisa y lo archiva solo".</p>
           </div>
         </section>
+
+        {/* Casos de Éxito Relacionados */}
+        <RelatedCaseStudiesBlock cases={['inmofuture']} className="mb-20" />
 
         {/* FAQ */}
         <section className="mb-20">

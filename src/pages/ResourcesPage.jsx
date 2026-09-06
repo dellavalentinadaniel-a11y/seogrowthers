@@ -274,9 +274,9 @@ const ResourcesPage = () => {
         <section className="mb-16 mt-8">
           <div className="max-w-3xl">
             <span className="font-label text-xs tracking-[0.2em] text-secondary uppercase mb-4 block">Capítulo 03</span>
-            <h2 className="font-headline text-4xl md:text-5xl font-bold text-on-surface leading-tight mb-6">
-              BIBLIOTECA DE <span className="bg-gradient-to-r from-primary-container to-secondary-container bg-clip-text text-transparent">RECURSOS_NEURALES</span>
-            </h2>
+            <h1 className="font-headline text-4xl md:text-5xl font-bold text-on-surface leading-tight mb-6">
+              Biblioteca de <span className="bg-gradient-to-r from-primary-container to-secondary-container bg-clip-text text-transparent">Recursos Estratégicos y Guías Técnicas</span>
+            </h1>
             <p className="text-on-surface-variant text-lg leading-relaxed">
               Accede a la arquitectura del conocimiento. Activos digitales, documentación técnica avanzada y simulaciones de entrenamiento para optimizar tu presencia en buscadores y desarrollo.
             </p>

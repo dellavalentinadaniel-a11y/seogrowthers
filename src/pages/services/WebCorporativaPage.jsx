@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
-import InternalLinkingCTA from '@/components/shared/InternalLinkingCTA';
+import InternalLinkingCTA, { RelatedCaseStudiesBlock } from '@/components/shared/InternalLinkingCTA';
 import { trackWhatsAppClick, trackCTAClick } from '@/lib/analytics';
 
 const features = [
@@ -156,6 +156,9 @@ const WebCorporativaPage = () => {
             ))}
           </div>
         </section>
+
+        {/* Casos de Éxito Relacionados */}
+        <RelatedCaseStudiesBlock cases={['aluvalle']} className="mb-20" />
 
         {/* FAQ */}
         <section className="mb-20">

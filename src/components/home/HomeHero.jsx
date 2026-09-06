@@ -189,21 +189,29 @@ const HomeHero = () => {
               )}
 
               {/* Main Heading */}
-              {activeSlide.type !== 'welcome' && (
-                <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white mb-2 md:mb-4 leading-[1.15] tracking-tighter">
-                  <span className="line-clamp-2 md:line-clamp-none">{activeSlide.title}</span>
-                </h1>
-              )}
-
-              {/* Subtitle */}
-              {activeSlide.type !== 'welcome' && (
-                <p className="text-base md:text-lg text-gray-200 mb-6 md:mb-8 max-w-3xl font-body leading-relaxed">
-                  {activeSlide.subtitle}
-                </p>
+              {activeSlide.type === 'welcome' ? (
+                <>
+                  <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white mb-2 md:mb-4 leading-[1.15] tracking-tighter">
+                    Potenciá tu Crecimiento Digital con <br className="hidden sm:inline" />
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-white to-blue-500">Ingeniería Web, SEO & IA</span>
+                  </h1>
+                  <p className="text-base md:text-lg text-gray-200 mb-6 md:mb-8 max-w-3xl font-body leading-relaxed">
+                    {activeSlide.subtitle}
+                  </p>
+                </>
+              ) : (
+                <>
+                  <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white mb-2 md:mb-4 leading-[1.15] tracking-tighter">
+                    <span className="line-clamp-2 md:line-clamp-none">{activeSlide.title}</span>
+                  </h2>
+                  <p className="text-base md:text-lg text-gray-200 mb-6 md:mb-8 max-w-3xl font-body leading-relaxed">
+                    {activeSlide.subtitle}
+                  </p>
+                </>
               )}
 
               {/* CTA Buttons */}
-              <div className={`flex flex-col sm:flex-row flex-wrap gap-4 items-start ${activeSlide.type === 'welcome' ? 'mt-[160px] sm:mt-[220px] md:mt-[280px]' : ''}`}>
+              <div className="flex flex-col sm:flex-row flex-wrap gap-4 items-start">
                 <Link to={activeSlide.link}>
                   <Button
                     size="lg"

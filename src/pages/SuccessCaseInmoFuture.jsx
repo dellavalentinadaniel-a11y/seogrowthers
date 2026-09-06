@@ -20,10 +20,10 @@ const SuccessCaseInmoFuture = () => {
   return (
     <div className="text-on-surface font-body min-h-screen">
       <Helmet>
-        <title>Caso de Éxito: InmoFuture - Plataforma Inmobiliaria | SEO Growthers</title>
+        <title>Caso InmoFuture: Plataforma PropTech de Alto Rendimiento | SEO Growthers</title>
         <meta name="description" content="Caso de éxito InmoFuture: plataforma inmobiliaria premium con buscador inteligente, CRM integrado. LCP de 4.5s a 1.2s, conversión de 1.2% a 5.5%." />
         <link rel="canonical" href="https://seogrowthers.com/services/success-cases/inmofuture-plataforma-inmobiliaria" />
-        <meta property="og:title" content="Caso de Éxito: InmoFuture | SEO Growthers" />
+        <meta property="og:title" content="Caso InmoFuture: Plataforma PropTech de Alto Rendimiento | SEO Growthers" />
         <meta property="og:description" content="Plataforma inmobiliaria premium: +358% en conversión, LCP 1.2s, CRM integrado." />
         <meta property="og:url" content="https://seogrowthers.com/services/success-cases/inmofuture-plataforma-inmobiliaria" />
         <meta property="og:type" content="article" />
@@ -126,9 +126,55 @@ const SuccessCaseInmoFuture = () => {
             Solicitar Consultoría Gratuita <span className="material-symbols-outlined text-sm">arrow_forward</span>
           </a>
           <div className="absolute -right-20 -top-20 w-64 h-64 bg-primary-container/10 blur-[100px] rounded-full pointer-events-none"></div>
+        {/* Servicios Aplicados en este Caso (Internal Linking Recíproco) */}
+        <section className="mt-16 border-t border-outline-variant/10 pt-10">
+          <span className="text-xs uppercase font-mono tracking-widest text-primary font-bold block mb-2">
+            Servicios Aplicados en este Caso
+          </span>
+          <h3 className="text-2xl font-bold font-headline text-on-surface mb-6">
+            Ecosistema técnico desarrollado para InmoFuture
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <Link 
+              to="/services/apps-software" 
+              className="p-6 rounded-2xl bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all group"
+            >
+              <span className="text-xs font-mono uppercase text-primary font-bold block mb-1">Software PropTech</span>
+              <h4 className="text-lg font-bold text-on-surface group-hover:text-primary transition-colors mb-2">
+                Apps & Software a Medida
+              </h4>
+              <p className="text-on-surface-variant text-xs leading-relaxed">
+                Desarrollo full-stack de la plataforma inmobiliaria con filtrado reactivo de propiedades y base de datos optimizada.
+              </p>
+            </Link>
+            <Link 
+              to="/services/automatizacion-ia" 
+              className="p-6 rounded-2xl bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all group"
+            >
+              <span className="text-xs font-mono uppercase text-primary font-bold block mb-1">Flujos Inteligentes</span>
+              <h4 className="text-lg font-bold text-on-surface group-hover:text-primary transition-colors mb-2">
+                Automatización con IA
+              </h4>
+              <p className="text-on-surface-variant text-xs leading-relaxed">
+                Asignación inteligente de prospectos, calificación automática de compradores y notificaciones instantáneas a asesores.
+              </p>
+            </Link>
+            <Link 
+              to="/services/integraciones-no-code" 
+              className="p-6 rounded-2xl bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all group"
+            >
+              <span className="text-xs font-mono uppercase text-primary font-bold block mb-1">Conectividad Total</span>
+              <h4 className="text-lg font-bold text-on-surface group-hover:text-primary transition-colors mb-2">
+                Integraciones No-Code
+              </h4>
+              <p className="text-on-surface-variant text-xs leading-relaxed">
+                Sincronización bidireccional entre portales inmobiliarios, WhatsApp Business API y Google Workspace.
+              </p>
+            </Link>
+          </div>
         </section>
 
-        <InternalLinkingCTA variant="webdev" />
+        <InternalLinkingCTA variant="audit" />
       </main>
     </div>
   );

@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import ScrollToTop from '@/components/layout/ScrollToTop';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
-import InternalLinkingCTA from '@/components/shared/InternalLinkingCTA';
+import InternalLinkingCTA, { RelatedCaseStudiesBlock } from '@/components/shared/InternalLinkingCTA';
 import LeadQualifierForm from '@/components/contact/LeadQualifierForm';
 import TechMarquee from '@/components/shared/TechMarquee';
 import { trackCTAClick } from '@/lib/analytics';
@@ -465,6 +465,9 @@ const DesarrolloWebPage = () => {
 
         {/* Dynamic CTA Block 1 (Neuquén Local SEO) */}
         <InternalLinkingCTA variant="seo" />
+
+        {/* Casos de Éxito Relacionados */}
+        <RelatedCaseStudiesBlock cases={['aluvalle', 'inmofuture']} className="mb-32" />
 
         {/* FAQ Section with strategically connected questions */}
         <section className="mb-32">

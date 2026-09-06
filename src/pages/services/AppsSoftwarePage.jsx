@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import ScrollToTop from '@/components/layout/ScrollToTop';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
-import InternalLinkingCTA from '@/components/shared/InternalLinkingCTA';
+import InternalLinkingCTA, { RelatedCaseStudiesBlock } from '@/components/shared/InternalLinkingCTA';
 import { trackCTAClick } from '@/lib/analytics';
 
 const FAQItem = ({ faq }) => {
@@ -22,20 +22,20 @@ const FAQItem = ({ faq }) => {
 };
 
 const faqs = [
-  { question: "¿Qué tipos de aplicaciones desarrollan?", answer: "Desarrollamos aplicaciones móviles nativas (iOS y Android), aplicaciones web progresivas (PWA), plataformas SaaS, sistemas de gestión internos, dashboards personalizados y herramientas empresariales a medida. Cada proyecto se diseña según las necesidades específicas de tu negocio." },
-  { question: "¿Cuánto tiempo toma desarrollar una aplicación?", answer: "Depende de la complejidad. Una app MVP puede estar lista en 6-8 semanas. Aplicaciones con funcionalidades avanzadas (pagos, geolocalización, IA integrada) entre 3 y 5 meses. Siempre arrancamos con un prototipo validado para minimizar riesgos." },
-  { question: "¿Qué tecnologías utilizan?", answer: "Para apps móviles: React Native y Flutter para desarrollo multiplataforma, Swift y Kotlin para nativo puro. Para software web: React, Next.js, Node.js y PostgreSQL. Usamos arquitecturas escalables en la nube (AWS, GCP, Supabase) para garantizar rendimiento." },
-  { question: "¿Incluyen mantenimiento y soporte post-lanzamiento?", answer: "Sí. Todos nuestros proyectos incluyen 3 meses de soporte post-lanzamiento con corrección de bugs, actualizaciones de seguridad y optimización de rendimiento. Ofrecemos planes de mantenimiento continuo para iteraciones y nuevas funcionalidades." },
-  { question: "¿Puedo integrar mi app con sistemas que ya uso?", answer: "Absolutamente. Desarrollamos integraciones con APIs de terceros, CRMs (HubSpot, Salesforce), pasarelas de pago (Mercado Pago, Stripe), ERPs, sistemas de facturación y cualquier herramienta que tu negocio necesite conectar." },
+  { question: "¿Qué tipos de aplicaciones y software desarrollan?", answer: "Desarrollamos aplicaciones móviles nativas y multiplataforma (iOS y Android con React Native y Flutter), portales web progresivos (PWA), arquitecturas SaaS multi-inquilino, sistemas de gestión ERP/CRM a medida y dashboards analíticos en tiempo real. Cada producto se diseña con código modular y escalable para acompañar el crecimiento de tu empresa." },
+  { question: "¿Cuánto tiempo toma desarrollar una aplicación o plataforma a medida?", answer: "El plazo varía según el alcance y la complejidad funcional. Un MVP (Producto Mínimo Viable) validado para salir al mercado suele requerir entre 6 y 8 semanas. Plataformas complejas con pasarelas de pago, geolocalización, sincronización de base de datos offline o IA integrada toman de 3 a 5 meses en sprints ágiles de dos semanas." },
+  { question: "¿Quién es el propietario del código fuente y la propiedad intelectual?", answer: "Vos. El 100% de la propiedad intelectual, repositorios de código en GitHub, esquemas de bases de datos y accesos a servicios cloud son transferidos íntegramente a tu empresa tras la entrega del proyecto, sin dependencias propietarias ni contratos de retención." },
+  { question: "¿Qué stack tecnológico utilizan y por qué?", answer: "Para frontend utilizamos React, TypeScript, Next.js y Tailwind CSS por su velocidad y mantenibilidad. Para backend y datos empleamos Node.js, Python, PostgreSQL y Supabase con contenedores Docker. Esta combinación asegura tiempos de respuesta mínimos (latencia < 50ms) y alta escalabilidad horizontal." },
+  { question: "¿Incluyen soporte técnico y mantenimiento post-lanzamiento?", answer: "Sí. Todos nuestros desarrollos incluyen una garantía de 90 días post-despliegue que cubre corrección de incidencias, optimizaciones de rendimiento y ajustes de compatibilidad con nuevas versiones de sistemas operativos móviles (iOS/Android) y navegadores web." },
 ];
 
 const solutions = [
-  { icon: "phone_iphone", title: "Apps Móviles", desc: "Aplicaciones nativas y multiplataforma con experiencia de usuario premium. Publicación en App Store y Google Play incluida.", tag: "Mobile" },
-  { icon: "web", title: "Plataformas SaaS", desc: "Software como servicio escalable, con suscripciones, multi-tenancy, dashboards y analytics integrados desde el día uno.", tag: "Cloud" },
-  { icon: "dashboard_customize", title: "Sistemas de Gestión", desc: "ERPs, CRMs y herramientas internas personalizadas que se adaptan a tu flujo de trabajo, no al revés.", tag: "Enterprise" },
-  { icon: "api", title: "APIs & Integraciones", desc: "Conectamos tus sistemas existentes. APIs REST y GraphQL robustas, documentadas y listas para escalar.", tag: "Backend" },
-  { icon: "shopping_cart", title: "Marketplaces", desc: "Plataformas de comercio multi-vendor con gestión de vendedores, pagos split y logística integrada.", tag: "E-Commerce" },
-  { icon: "smart_toy", title: "Software con IA", desc: "Aplicaciones potenciadas con inteligencia artificial: recomendaciones, procesamiento de lenguaje natural y visión computacional.", tag: "IA" },
+  { icon: "phone_iphone", title: "Apps Móviles Multiplataforma", desc: "Desarrollo con React Native y Flutter. Un único código base optimizado para iOS y Android con rendimiento cercano al nativo y costo eficiente.", tag: "Mobile" },
+  { icon: "web", title: "Plataformas SaaS & Cloud", desc: "Software as a Service escalable con arquitectura multi-tenant, gestión de suscripciones automáticas, facturación y métricas de retención.", tag: "Cloud" },
+  { icon: "dashboard_customize", title: "Sistemas de Gestión Internos (ERP/CRM)", desc: "Herramientas operativas diseñadas para tus flujos de trabajo exactos, eliminando licencias mensuales caras de herramientas genéricas.", tag: "Enterprise" },
+  { icon: "api", title: "APIs RESTful & Microservicios", desc: "Arquitectura backend robusta y documentada con OpenAPI/Swagger para interconectar aplicaciones web, móviles y sistemas de terceros.", tag: "Backend" },
+  { icon: "shopping_cart", title: "Portales Transaccionales & Marketplaces", desc: "Plataformas B2B y B2C con gestión multi-vendedor, liquidaciones automáticas mediante Mercado Pago Split y logística en tiempo real.", tag: "E-Commerce" },
+  { icon: "smart_toy", title: "Software Potenciado con IA", desc: "Sistemas inteligentes con procesamiento de lenguaje natural, clasificación automática de documentos y motores de recomendación predictiva.", tag: "IA" },
 ];
 
 const AppsSoftwarePage = () => {
@@ -44,20 +44,20 @@ const AppsSoftwarePage = () => {
   return (
     <div className="text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container min-h-screen">
       <Helmet>
-        <title>Desarrollo de Apps y Software a Medida | Apps Móviles, SaaS y Sistemas | SEO Growthers</title>
-        <meta name="description" content="Desarrollamos aplicaciones móviles, software a medida, plataformas SaaS y sistemas empresariales. De la idea al producto funcional con tecnología de punta. Consultá gratis." />
+        <title>Desarrollo de Apps y Software a Medida | Soluciones Cloud & SaaS - SEO Growthers</title>
+        <meta name="description" content="Desarrollo de software y aplicaciones móviles a medida en Argentina. Apps con React Native, plataformas SaaS escalables y sistemas cloud de alta gama. Cotizá tu proyecto." />
         <link rel="canonical" href="https://seogrowthers.com/services/apps-software" />
         <meta property="og:title" content="Desarrollo de Apps y Software a Medida | SEO Growthers" />
-        <meta property="og:description" content="Apps móviles, plataformas SaaS y software empresarial a medida. Desarrollo con React Native, Flutter y arquitecturas cloud escalables." />
+        <meta property="og:description" content="Ingeniería de software, plataformas SaaS y aplicaciones móviles de alto rendimiento para empresas y startups en Argentina." />
         <meta property="og:url" content="https://seogrowthers.com/services/apps-software" />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="keywords" content="desarrollo apps, software a medida, aplicaciones moviles, desarrollo saas, apps react native, flutter argentina, software empresarial, desarrollo aplicaciones" />
+        <meta name="keywords" content="desarrollo apps neuquen, software a medida argentina, desarrollo saas, apps react native, flutter desarrollo, desarrollo sistemas empresariales" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
-          "name": "Desarrollo de Apps y Software a Medida",
-          "description": "Servicio de desarrollo de aplicaciones móviles, plataformas SaaS, sistemas de gestión y software empresarial personalizado.",
+          "name": "Desarrollo de Aplicaciones y Software a Medida",
+          "description": "Servicios integrales de ingeniería de software, arquitectura cloud, plataformas SaaS y aplicaciones móviles para empresas.",
           "provider": {
             "@type": "ProfessionalService",
             "name": "SEO Growthers",
@@ -68,7 +68,7 @@ const AppsSoftwarePage = () => {
             { "@type": "Country", "name": "Argentina" },
             { "@type": "Country", "name": "España" }
           ],
-          "serviceType": "Desarrollo de Software"
+          "serviceType": "Ingeniería de Software & Apps"
         })}</script>
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
@@ -84,19 +84,19 @@ const AppsSoftwarePage = () => {
 
         {/* Hero */}
         <section className="mb-20 text-center">
-          <span className="font-label text-xs tracking-[0.2em] text-purple-400 uppercase mb-4 block">Apps Personalizadas · Software a Medida</span>
+          <span className="font-label text-xs tracking-[0.2em] text-purple-400 uppercase mb-4 block">Ingeniería Digital & Cloud Solutions</span>
           <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold text-on-surface tracking-tight mb-6">
-            Apps & Software <span className="bg-gradient-to-r from-purple-400 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">a Medida</span>
+            Ingeniería de Software Escalable, <span className="bg-gradient-to-r from-purple-400 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">Plataformas Web y Soluciones Cloud</span>
           </h1>
           <p className="max-w-3xl mx-auto text-on-surface-variant text-lg md:text-xl leading-relaxed mb-10">
-            Convertimos tu idea en un producto digital funcional. Aplicaciones móviles, plataformas SaaS y software empresarial diseñados para escalar con tu negocio.
+            Convertimos requisitos de negocio complejos en productos digitales estables, veloces y seguros. Desarrollamos aplicaciones móviles nativas y multiplataforma, sistemas SaaS y software empresarial diseñado para escalar sin deuda técnica.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/contact" onClick={() => trackCTAClick('apps_hero', '/contact')} className="px-8 py-4 bg-gradient-to-r from-purple-500 to-fuchsia-500 text-white font-bold rounded-xl text-sm tracking-wider hover:shadow-lg hover:shadow-purple-500/25 transition-all">
-              Consultá sobre tu proyecto
+              Agendar Consulta Técnica Gratuita
             </Link>
             <a href="#soluciones" className="px-8 py-4 border border-purple-400/30 text-purple-400 font-bold rounded-xl text-sm tracking-wider hover:bg-purple-500/10 transition-all">
-              Ver Soluciones
+              Ver Soluciones y Stack
             </a>
           </div>
         </section>
@@ -104,10 +104,10 @@ const AppsSoftwarePage = () => {
         {/* Stats */}
         <section className="mb-20 grid grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            { value: "50+", label: "Proyectos entregados" },
-            { value: "99.9%", label: "Uptime garantizado" },
-            { value: "4.9★", label: "Satisfacción promedio" },
-            { value: "6-8", label: "Semanas para MVP" },
+            { value: "50+", label: "Proyectos y plataformas entregadas" },
+            { value: "99.95%", label: "Disponibilidad de infraestructura" },
+            { value: "< 50ms", label: "Latencia media de API en producción" },
+            { value: "6-8 sem", label: "Tiempo promedio a primer MVP" },
           ].map((stat) => (
             <div key={stat.label} className="text-center p-6 rounded-2xl bg-surface-container-low border border-outline-variant/10">
               <p className="font-headline text-3xl md:text-4xl font-bold text-purple-400 mb-2">{stat.value}</p>
@@ -116,13 +116,33 @@ const AppsSoftwarePage = () => {
           ))}
         </section>
 
+        {/* Filosofía Técnica */}
+        <section className="mb-20 p-8 md:p-12 rounded-[2.5rem] bg-gradient-to-br from-surface-container-low to-purple-950/20 border border-outline-variant/10">
+          <div className="max-w-4xl mx-auto space-y-6">
+            <span className="font-mono text-xs uppercase tracking-widest text-purple-400 font-bold block">
+              Estándares de Ingeniería
+            </span>
+            <h2 className="font-headline text-2xl md:text-4xl font-bold text-on-surface">
+              Construir sin deuda técnica: Código mantenible, tipado estricto y testing continuo
+            </h2>
+            <div className="space-y-4 text-on-surface-variant leading-relaxed text-sm md:text-base">
+              <p>
+                Muchas empresas cometen el error de construir software apresurado sobre bases frágiles, terminando en plataformas que colapsan al superar los primeros 1,000 usuarios activos. En SEO Growthers abordamos el desarrollo desde la ingeniería de software profesional: tipado estricto con TypeScript, validación de esquemas con Zod, testing automatizado de integración y aislamiento de servicios con Docker.
+              </p>
+              <p>
+                Ya sea que necesites digitalizar operaciones críticas en logística y petróleo, o lanzar una plataforma PropTech que procese consultas masivas de inmuebles, estructuramos bases de datos relacionales PostgreSQL indexadas con precisión para garantizar respuestas instantáneas en todo momento.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Solutions */}
         <section className="mb-20" id="soluciones">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-on-surface text-center mb-4">
-            ¿Qué podemos construir para vos?
+            ¿Qué podemos construir para tu empresa?
           </h2>
           <p className="text-on-surface-variant text-center max-w-2xl mx-auto mb-12">
-            Soluciones de software para cada necesidad, desde apps móviles hasta plataformas empresariales completas.
+            Soluciones de software personalizadas que se adaptan a tus requerimientos operativos y objetivos de rentabilidad.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {solutions.map((sol) => (
@@ -138,17 +158,67 @@ const AppsSoftwarePage = () => {
           </div>
         </section>
 
+        {/* Tabla Comparativa: Nativo vs Multiplataforma vs PWA */}
+        <section className="mb-20">
+          <div className="text-center max-w-2xl mx-auto mb-10">
+            <h2 className="font-headline text-3xl font-bold text-on-surface mb-3">
+              ¿Nativo, Híbrido o PWA? Elegí el enfoque óptimo
+            </h2>
+            <p className="text-on-surface-variant text-sm">
+              Comparamos los modelos de desarrollo de aplicaciones para maximizar el retorno de tu presupuesto.
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-sm border-collapse rounded-2xl overflow-hidden bg-surface-container-low border border-outline-variant/10">
+              <thead>
+                <tr className="border-b border-outline-variant/15 bg-surface-variant/30 text-on-surface font-headline font-bold">
+                  <th className="p-4">Criterio</th>
+                  <th className="p-4 text-purple-400">Multiplataforma (React Native / Flutter)</th>
+                  <th className="p-4 text-slate-300">Nativo Puro (Swift / Kotlin)</th>
+                  <th className="p-4 text-slate-400">PWA (Progressive Web App)</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-outline-variant/10 text-on-surface-variant text-xs md:text-sm">
+                <tr>
+                  <td className="p-4 font-semibold text-on-surface">Costo y tiempo a mercado</td>
+                  <td className="p-4 text-purple-400 font-medium">Óptimo (1 código para iOS y Android)</td>
+                  <td className="p-4">Alto (2 desarrollos y equipos separados)</td>
+                  <td className="p-4">Muy bajo (web adaptable)</td>
+                </tr>
+                <tr>
+                  <td className="p-4 font-semibold text-on-surface">Rendimiento y fluidez</td>
+                  <td className="p-4 text-purple-400 font-medium">Excelente (60fps nativos)</td>
+                  <td className="p-4">Máximo posible</td>
+                  <td className="p-4">Dependiente del navegador</td>
+                </tr>
+                <tr>
+                  <td className="p-4 font-semibold text-on-surface">Publicación en Tiendas</td>
+                  <td className="p-4 text-purple-400 font-medium">App Store y Google Play</td>
+                  <td className="p-4">App Store y Google Play</td>
+                  <td className="p-4">Instalación directa sin tiendas</td>
+                </tr>
+                <tr>
+                  <td className="p-4 font-semibold text-on-surface">Acceso a hardware (GPS/Cámara)</td>
+                  <td className="p-4 text-purple-400 font-medium">Completo mediante librerías puente</td>
+                  <td className="p-4">Acceso total sin intermediarios</td>
+                  <td className="p-4">Limitado por políticas del navegador</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
         {/* Process */}
         <section className="mb-20">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-on-surface text-center mb-12">
-            Nuestro proceso de desarrollo
+            Nuestro proceso de ingeniería ágil
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {[
-              { step: "01", title: "Discovery", desc: "Analizamos tu idea, definimos alcance, arquitectura técnica y diseñamos wireframes validados con usuarios reales.", icon: "lightbulb" },
-              { step: "02", title: "Diseño UX/UI", desc: "Creamos prototipos interactivos con diseño premium. Cada pantalla se testea antes de escribir una línea de código.", icon: "palette" },
-              { step: "03", title: "Desarrollo", desc: "Sprints de 2 semanas con demos. Código limpio, testing automatizado y CI/CD para entregas continuas.", icon: "code" },
-              { step: "04", title: "Lanzamiento", desc: "Deploy en producción, publicación en stores, monitoreo 24/7 y soporte dedicado post-lanzamiento.", icon: "rocket_launch" },
+              { step: "01", title: "Discovery Técnico", desc: "Modelamos la arquitectura de datos, casos de uso y requerimientos no funcionales de seguridad y escalabilidad.", icon: "lightbulb" },
+              { step: "02", title: "Prototipado UX/UI", desc: "Diseñamos sistemas de componentes en Figma con validación interactiva antes de comprometer horas de desarrollo.", icon: "palette" },
+              { step: "03", title: "Sprints de Desarrollo", desc: "Ciclos iterativos de 2 semanas con demos funcionales, pipelines de CI/CD automatizados y cobertura de tests.", icon: "code" },
+              { step: "04", title: "Despliegue & DevOps", desc: "Puesta en producción con balanceo de carga, monitoreo de errores en tiempo real y soporte técnico garantizado.", icon: "rocket_launch" },
             ].map((p) => (
               <div key={p.step} className="p-6 rounded-2xl bg-surface-container-low border border-outline-variant/10 text-center">
                 <div className="w-14 h-14 mx-auto mb-4 rounded-full bg-purple-400/10 flex items-center justify-center">
@@ -165,21 +235,21 @@ const AppsSoftwarePage = () => {
         {/* Tech Stack */}
         <section className="mb-20">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-on-surface text-center mb-4">
-            Tecnologías que dominamos
+            Stack Tecnológico Seleccionado
           </h2>
           <p className="text-on-surface-variant text-center max-w-xl mx-auto mb-10">
-            Elegimos la herramienta correcta para cada proyecto, priorizando rendimiento y escalabilidad.
+            Elegimos tecnologías de código abierto maduras, con ecosistemas globales robustos y soporte continuo.
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
             {[
-              { name: "React Native", category: "Mobile" },
-              { name: "Flutter", category: "Mobile" },
-              { name: "React / Next.js", category: "Frontend" },
-              { name: "Node.js", category: "Backend" },
-              { name: "PostgreSQL", category: "Database" },
-              { name: "Supabase", category: "BaaS" },
-              { name: "AWS / GCP", category: "Cloud" },
-              { name: "Docker", category: "DevOps" },
+              { name: "React Native", category: "Mobile Multiplataforma" },
+              { name: "Flutter", category: "Mobile & Desktop" },
+              { name: "React / Vite", category: "Frontend Web" },
+              { name: "Node.js / Express", category: "Backend Microservicios" },
+              { name: "PostgreSQL", category: "Base de Datos Relacional" },
+              { name: "Supabase", category: "Auth, Realtime & Storage" },
+              { name: "Docker", category: "Contenedores & Despliegue" },
+              { name: "Python", category: "Pipelines de Datos & IA" },
             ].map((tech) => (
               <div key={tech.name} className="p-4 rounded-xl bg-surface-container-low border border-outline-variant/10 text-center hover:border-purple-400/20 transition-all">
                 <p className="font-headline font-bold text-sm text-on-surface">{tech.name}</p>
@@ -189,15 +259,22 @@ const AppsSoftwarePage = () => {
           </div>
         </section>
 
+        {/* Casos de Éxito Relacionados (Internal Linking Obligatorio) */}
+        <RelatedCaseStudiesBlock 
+          cases={['inmofuture', 'seo-platform']} 
+          title="Casos de Éxito en Desarrollo de Software"
+          subtitle="Sistemas y aplicaciones web de alto rendimiento diseñados con metodologías ágiles."
+        />
+
         <InternalLinkingCTA variant="contact" />
 
         {/* FAQ */}
         <section className="mb-20">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-on-surface text-center mb-4">
-            Preguntas frecuentes sobre desarrollo de apps
+            Preguntas frecuentes sobre desarrollo de software
           </h2>
           <p className="text-on-surface-variant text-center max-w-xl mx-auto mb-10">
-            Todo lo que necesitás saber antes de arrancar tu proyecto.
+            Todo lo que necesitás saber antes de comenzar a construir tu producto digital.
           </p>
           <div className="max-w-3xl mx-auto space-y-3">
             {faqs.map((faq, i) => <FAQItem key={i} faq={faq} />)}

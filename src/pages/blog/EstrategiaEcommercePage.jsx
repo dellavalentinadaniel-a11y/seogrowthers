@@ -402,6 +402,45 @@ const EstrategiaEcommercePage = () => {
             </div>
           </section>
 
+          {/* SECCIÓN 6: RETENCIÓN Y LTV */}
+          <section className="space-y-6">
+            <h2 className="font-headline text-2xl md:text-4xl font-bold text-white tracking-tight flex items-center gap-3 border-b border-cyan-500/20 pb-3">
+              <span className="text-cyan-400 font-mono">06.</span> Fidelización, Automatización y Valor de Vida del Cliente (LTV)
+            </h2>
+            <p className="text-slate-350 leading-relaxed font-light text-sm md:text-base">
+              La adquisición orgánica mediante SEO es solo la primera mitad de la ecuación. Una de las mayores limitaciones de las soluciones cerradas era la imposibilidad de construir una base de datos propia y activar flujos automatizados de re-compra. En Tiendanube contás con el 100% de la propiedad de los datos de tus compradores: correos, números de teléfono y patrones de consumo.
+            </p>
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="p-6 rounded-2xl bg-slate-900/70 border border-white/10 space-y-3">
+                <h4 className="font-bold text-white text-base flex items-center gap-2">
+                  <TrendingUp className="w-4 h-4 text-cyan-400" />
+                  Recuperación de Carritos
+                </h4>
+                <p className="text-xs text-slate-400 leading-relaxed">
+                  Secuencias automáticas por WhatsApp y correo en los primeros 60 minutos tras el abandono, recuperando entre un 15% y un 28% de operaciones perdidas.
+                </p>
+              </div>
+              <div className="p-6 rounded-2xl bg-slate-900/70 border border-white/10 space-y-3">
+                <h4 className="font-bold text-white text-base flex items-center gap-2">
+                  <Zap className="w-4 h-4 text-cyan-400" />
+                  Cross-Selling Predictivo
+                </h4>
+                <p className="text-xs text-slate-400 leading-relaxed">
+                  Recomendaciones dinámicas de accesorios y productos complementarios en la pantalla de confirmación y en los correos de despacho del pedido.
+                </p>
+              </div>
+              <div className="p-6 rounded-2xl bg-slate-900/70 border border-white/10 space-y-3">
+                <h4 className="font-bold text-white text-base flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-cyan-400" />
+                  Programas de Puntos VIP
+                </h4>
+                <p className="text-xs text-slate-400 leading-relaxed">
+                  Incentivos para clientes recurrentes que aumentan la frecuencia de compra anual en más de un 40% sin erosionar tus márgenes brutos.
+                </p>
+              </div>
+            </div>
+          </section>
+
           {/* GOOGLE BUSINESS REVIEWS CAROUSEL & CTA */}
           <GoogleBusinessReviews />
 
