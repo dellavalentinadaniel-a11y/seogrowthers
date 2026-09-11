@@ -44,16 +44,16 @@ const AutomatizacionIAPage = () => {
   return (
     <div className="text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container min-h-screen">
       <Helmet>
-        <title>Automatización con IA en Neuquén | Chatbots, RPA y Agentes | SEO Growthers</title>
-        <meta name="description" content="Automatizá tu empresa con inteligencia artificial en Neuquén y Argentina: asistentes conversacionales 24/7, embudos comerciales y agentes autónomos. Reducí hasta un 60% tus costos." />
-        <link rel="canonical" href="https://seogrowthers.com/services/automatizacion-ia" />
-        <meta property="og:title" content="Automatización con IA y Agentes Autónomos | SEO Growthers" />
-        <meta property="og:description" content="Sistemas de inteligencia artificial aplicados al crecimiento empresarial. Chatbots, RPA contable y flujos autónomos de venta en Argentina." />
-        <meta property="og:url" content="https://seogrowthers.com/services/automatizacion-ia" />
+        <title>Automatización e Integración de IA para Empresas | SEO Growthers</title>
+        <meta name="description" content="Automatización e integración de inteligencia artificial para empresas en Neuquén, Argentina y LatAm: chatbots con RAG, agentes autónomos, RPA y flujos de venta 24/7." />
+        <link rel="canonical" href="https://seogrowthers.com/servicios/automatizacion-ia" />
+        <meta property="og:title" content="Automatización e Integración de IA para Empresas | SEO Growthers" />
+        <meta property="og:description" content="Sistemas de inteligencia artificial aplicados al crecimiento empresarial: chatbots 24/7, automatización de procesos internos y agentes autónomos." />
+        <meta property="og:url" content="https://seogrowthers.com/servicios/automatizacion-ia" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="https://seogrowthers.com/logo_kiwi.png" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="keywords" content="automatizacion ia neuquen, agentes ia, chatbot inteligencia artificial argentina, rpa empresas, embudos de venta ia, automatizar procesos" />
+        <meta name="keywords" content="automatizacion ia neuquen, integracion ia empresas, chatbots inteligencia artificial argentina, rpa empresas, embudos de venta ia, agentes autonomos" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
@@ -87,7 +87,8 @@ const AutomatizacionIAPage = () => {
         <section className="mb-20 text-center">
           <span className="font-label text-xs tracking-[0.2em] text-tertiary uppercase mb-4 block">Automatización & IA Aplicada · Alto Rendimiento</span>
           <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold text-on-surface tracking-tight mb-6">
-            Transformá tu Operación con <span className="bg-gradient-to-r from-tertiary via-secondary to-primary bg-clip-text text-transparent">Inteligencia Artificial y Agentes Autónomos</span>
+            Automatización e Integración de <br />
+            <span className="bg-gradient-to-r from-tertiary via-secondary to-primary bg-clip-text text-transparent">Inteligencia Artificial para empresas</span>
           </h1>
           <p className="max-w-3xl mx-auto text-on-surface-variant text-lg md:text-xl leading-relaxed mb-10">
             Optimizá los costos operativos y liberá el tiempo de tu talento humano. Diseñamos sistemas inteligentes que responden clientes, sincronizan inventarios, generan reportes y ejecutan ventas en piloto automático los 365 días del año.

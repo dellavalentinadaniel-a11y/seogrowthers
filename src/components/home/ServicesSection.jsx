@@ -1,40 +1,40 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Search, Rocket, BarChart2, Check, ArrowRight } from 'lucide-react';
+import { Code2, Bot, TrendingUp, Check, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Link } from 'react-router-dom';
 
 const services = [
   {
     id: 1,
-    title: "Auditoría SEO",
-    description: "Análisis profundo de tu sitio web para identificar oportunidades de tráfico orgánico con los estándares de SEO Growthers.",
-    icon: Search,
-    features: ["Auditoría Técnica", "Análisis de Keywords", "Optimización On-Page"],
-    link: "/services/seo-audit",
-    color: "text-blue-400",
-    bg: "bg-blue-500/10"
-  },
-  {
-    id: 2,
-    title: "Growth Hacking",
-    description: "Estrategias de crecimiento acelerado basadas en datos y experimentación rápida.",
-    icon: Rocket,
-    features: ["Optimización de Funnel", "Viral Loops", "A/B Testing"],
-    link: "/services/growth-hacking",
+    title: "Desarrollo Web",
+    description: "Sitios corporativos, landing pages de alta conversión, e-commerce y sistemas a medida con velocidad y SEO de élite.",
+    icon: Code2,
+    features: ["Sitios Corporativos & Landing Pages", "E-commerce & Tiendas Online", "Sistemas Web y Apps a Medida"],
+    link: "/servicios/desarrollo-web",
     color: "text-cyan-400",
     bg: "bg-cyan-500/10"
   },
   {
+    id: 2,
+    title: "Automatización con IA",
+    description: "Chatbots inteligentes, flujos de trabajo autónomos, sincronizaciones no-code y agentes IA que multiplican tu productividad.",
+    icon: Bot,
+    features: ["Chatbots y Agentes 24/7", "Automatización de Procesos Internos", "Integración de IA en Sitios Existentes"],
+    link: "/servicios/automatizacion-ia",
+    color: "text-blue-400",
+    bg: "bg-blue-500/10"
+  },
+  {
     id: 3,
-    title: "Consultoría Digital",
-    description: "Asesoramiento estratégico personalizado para la transformación digital de tu empresa.",
-    icon: BarChart2,
-    features: ["Plan de Marketing", "Analítica Web", "Automatización"],
-    link: "/services/consulting",
-    color: "text-purple-400",
-    bg: "bg-purple-500/10"
+    title: "SEO y Posicionamiento",
+    description: "Posicionamiento orgánico de máxima autoridad para liderar búsquedas locales y nacionales con estrategias de datos reales.",
+    icon: TrendingUp,
+    features: ["SEO Local en Neuquén & LatAm", "Auditoría Técnica & Core Web Vitals", "Estrategia de Contenidos & Enlazado"],
+    link: "/servicios/seo",
+    color: "text-emerald-400",
+    bg: "bg-emerald-500/10"
   }
 ];
 

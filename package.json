@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host :: --port 3000",
     "tsc": "tsc --noEmit",
-    "build": "tsc && vite build",
+    "build": "tsc && vite build && node scripts/prerender.js",
+    "prerender": "node scripts/prerender.js",
     "preview": "vite preview --host :: --port 3000",
     "generate:sitemap": "node scripts/sitemap-generator.js",
     "deploy:zip": "npm run generate:sitemap && npm run build && cd dist && bestzip ../deploy.zip *",

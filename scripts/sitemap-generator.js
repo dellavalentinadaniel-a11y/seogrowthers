@@ -13,16 +13,21 @@ const __dirname = path.dirname(__filename);
 // Simple .env parser to avoid adding 'dotenv' dependency
 const loadEnv = () => {
   try {
-    const envPath = path.resolve(__dirname, '../.env');
-    if (fs.existsSync(envPath)) {
-      const envConfig = fs.readFileSync(envPath, 'utf8');
-      envConfig.split('\n').forEach((line) => {
-        const [key, value] = line.split('=');
-        if (key && value) {
-          process.env[key.trim()] = value.trim().replace(/^["']|["']$/g, '');
-        }
-      });
-    }
+    ['../.env', '../.env.local'].forEach((relPath) => {
+      const envPath = path.resolve(__dirname, relPath);
+      if (fs.existsSync(envPath)) {
+        const envConfig = fs.readFileSync(envPath, 'utf8');
+        envConfig.split('\n').forEach((line) => {
+          const trimmed = line.trim();
+          if (trimmed && !trimmed.startsWith('#')) {
+            const [key, ...values] = trimmed.split('=');
+            if (key && values.length > 0) {
+              process.env[key.trim()] = values.join('=').trim().replace(/^["']|["']$/g, '');
+            }
+          }
+        });
+      }
+    });
   } catch (error) {
     console.warn('Could not load .env file, relying on system environment variables.');
   }
@@ -42,50 +47,51 @@ if (!SUPABASE_URL || !SUPABASE_KEY) {
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const staticRoutes = [
+  // Home
   { path: '/', priority: 1.0, changefreq: 'daily' },
+
+  // Servicios Core (Pilares)
+  { path: '/servicios', priority: 0.9, changefreq: 'weekly' },
+  { path: '/servicios/desarrollo-web', priority: 0.9, changefreq: 'weekly' },
+  { path: '/servicios/automatizacion-ia', priority: 0.9, changefreq: 'weekly' },
+  { path: '/servicios/seo', priority: 0.9, changefreq: 'weekly' },
+  { path: '/servicios/marketing-digital', priority: 0.9, changefreq: 'weekly' },
+
+  // Subservicios: Desarrollo Web
+  { path: '/servicios/desarrollo-web/sitios-corporativos', priority: 0.8, changefreq: 'weekly' },
+  { path: '/servicios/desarrollo-web/ecommerce', priority: 0.8, changefreq: 'weekly' },
+  { path: '/servicios/desarrollo-web/landing-pages', priority: 0.8, changefreq: 'weekly' },
+  { path: '/servicios/desarrollo-web/sistemas-a-medida', priority: 0.8, changefreq: 'weekly' },
+
+  // Subservicios: Automatización con IA
+  { path: '/servicios/automatizacion-ia/chatbots', priority: 0.8, changefreq: 'weekly' },
+  { path: '/servicios/automatizacion-ia/procesos-internos', priority: 0.8, changefreq: 'weekly' },
+  { path: '/servicios/automatizacion-ia/integracion-web', priority: 0.8, changefreq: 'weekly' },
+  { path: '/servicios/automatizacion-ia/ventas', priority: 0.8, changefreq: 'weekly' },
+
+  // Casos de Éxito
+  { path: '/casos-de-exito', priority: 0.8, changefreq: 'weekly' },
+  { path: '/casos-de-exito/aluvalle-transformacion-digital', priority: 0.8, changefreq: 'monthly' },
+  { path: '/casos-de-exito/edv-remolques-tactica-logistica', priority: 0.8, changefreq: 'monthly' },
+  { path: '/casos-de-exito/inmofuture-plataforma-inmobiliaria', priority: 0.8, changefreq: 'monthly' },
+  { path: '/casos-de-exito/seo-growthers-plataforma-ecosistema', priority: 0.8, changefreq: 'monthly' },
+
+  // Blog & Foro
   { path: '/blog', priority: 0.9, changefreq: 'daily' },
   { path: '/forum', priority: 0.8, changefreq: 'daily' },
-  { path: '/news', priority: 0.9, changefreq: 'daily' },
-  { path: '/services', priority: 0.9, changefreq: 'weekly' },
-  { path: '/services/seo-neuquen', priority: 0.9, changefreq: 'weekly' },
-  { path: '/services/desarrollo-web-argentina', priority: 0.9, changefreq: 'weekly' },
-  { path: '/services/automatizacion-ia', priority: 0.9, changefreq: 'weekly' },
-  { path: '/services/landing-pages', priority: 0.9, changefreq: 'weekly' },
-  { path: '/services/web-corporativa', priority: 0.9, changefreq: 'weekly' },
-  { path: '/services/ecommerce', priority: 0.9, changefreq: 'weekly' },
-  { path: '/services/ecommerce/tiendanube', priority: 0.9, changefreq: 'weekly' },
-  { path: '/services/ecommerce/mercadoshops', priority: 0.9, changefreq: 'weekly' },
-  { path: '/services/marketing-digital', priority: 0.9, changefreq: 'weekly' },
-  { path: '/services/rpa-automatizacion', priority: 0.8, changefreq: 'weekly' },
-  { path: '/services/integraciones-no-code', priority: 0.8, changefreq: 'weekly' },
-  { path: '/services/ia-agentica-agentes', priority: 0.8, changefreq: 'weekly' },
-  { path: '/services/success-cases', priority: 0.8, changefreq: 'weekly' },
-  { path: '/services/testimonials', priority: 0.7, changefreq: 'weekly' },
-  { path: '/services/success-cases/aluvalle-transformacion-digital', priority: 0.7, changefreq: 'monthly' },
-  { path: '/services/success-cases/inmofuture-plataforma-inmobiliaria', priority: 0.7, changefreq: 'monthly' },
-  { path: '/services/success-cases/edv-remolques-tactica-logistica', priority: 0.7, changefreq: 'monthly' },
-  { path: '/services/success-cases/seo-growthers-plataforma-ecosistema', priority: 0.7, changefreq: 'monthly' },
-  { path: '/services/growth-hacking', priority: 0.8, changefreq: 'weekly' },
-  { path: '/services/consulting', priority: 0.8, changefreq: 'weekly' },
-  { path: '/resources', priority: 0.8, changefreq: 'weekly' },
-  { path: '/blog/seo/estrategia-seo-ecommerce-argentina-migracion-tiendanube', priority: 0.9, changefreq: 'weekly' },
-  { path: '/resources/estrategia-seo-ecommerce-argentina', priority: 0.8, changefreq: 'monthly' },
-  { path: '/recursos/estrategia-seo-ecommerce-argentina', priority: 0.8, changefreq: 'monthly' },
-  { path: '/resources/google-seo-fundamentals', priority: 0.8, changefreq: 'monthly' },
-  { path: '/resources/google-ai-studio-2026', priority: 0.8, changefreq: 'monthly' },
-  { path: '/resources/ssd-ps5-optimization-2026', priority: 0.8, changefreq: 'monthly' },
-  { path: '/resources/plantilla-keyword-research-ia', priority: 0.8, changefreq: 'monthly' },
-  { path: '/resources/checklist-core-web-vitals', priority: 0.8, changefreq: 'monthly' },
-  { path: '/news/fin-cookies-terceros-guia', priority: 0.7, changefreq: 'monthly' },
-  { path: '/news/diseno-web-interfaces-voz', priority: 0.7, changefreq: 'monthly' },
-  { path: '/tools', priority: 0.8, changefreq: 'weekly' },
+
+  // Páginas Institucionales y Conversión
+  { path: '/auditoria-seo-gratis', priority: 0.9, changefreq: 'weekly' },
+  { path: '/contacto', priority: 0.8, changefreq: 'monthly' },
+  { path: '/sobre-nosotros', priority: 0.8, changefreq: 'monthly' },
   { path: '/portfolio', priority: 0.8, changefreq: 'monthly' },
-  { path: '/auditoria-seo-gratis', priority: 0.9, changefreq: 'monthly' },
-  { path: '/about', priority: 0.7, changefreq: 'monthly' },
-  { path: '/contact', priority: 0.6, changefreq: 'monthly' },
+  { path: '/recursos', priority: 0.8, changefreq: 'weekly' },
+  { path: '/tools', priority: 0.8, changefreq: 'weekly' },
   { path: '/trabaja-con-nosotros', priority: 0.5, changefreq: 'monthly' },
-  { path: '/privacy-policy', priority: 0.3, changefreq: 'yearly' },
-  { path: '/terms-of-service', priority: 0.3, changefreq: 'yearly' },
+
+  // Legales
+  { path: '/legales/privacidad', priority: 0.3, changefreq: 'yearly' },
+  { path: '/legales/terminos', priority: 0.3, changefreq: 'yearly' },
 ];
 
 const generateSitemap = async () => {

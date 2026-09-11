@@ -60,14 +60,14 @@ const SuccessCasesPage = () => {
     "@type": "CollectionPage",
     "name": "Casos de Éxito - SEO Growthers",
     "description": "Casos de estudio reales y métricas verídicas sobre el impacto de nuestro trabajo de SEO y desarrollo web premium.",
-    "url": "https://seogrowthers.com/services/success-cases",
+    "url": "https://seogrowthers.com/casos-de-exito",
     "publisher": { "@type": "Organization", "name": "SEO Growthers", "url": "https://seogrowthers.com" },
     "mainEntity": {
       "@type": "ItemList",
       "itemListElement": cases.map((c, i) => ({
         "@type": "ListItem",
         "position": i + 1,
-        "url": `https://seogrowthers.com/services/success-cases/${c.slug}`,
+        "url": `https://seogrowthers.com/casos-de-exito/${c.slug}`,
         "name": c.title
       }))
     }
@@ -189,7 +189,7 @@ const SuccessCasesPage = () => {
                   {/* Actions links */}
                   <div className="flex flex-wrap items-center gap-4 mt-auto">
                     <Link
-                      to={`/services/success-cases/${c.slug}`}
+                      to={`/casos-de-exito/${c.slug}`}
                       className="inline-flex items-center gap-2 px-6 py-3.5 bg-white/10 hover:bg-cyan-400 hover:text-[#0d0e17] text-white font-headline text-xs font-black uppercase tracking-[0.2em] rounded-xl transition-all duration-300 hover:shadow-[0_0_25px_rgba(6,182,212,0.3)]"
                     >
                       <span>Estudiar Caso Completo</span>

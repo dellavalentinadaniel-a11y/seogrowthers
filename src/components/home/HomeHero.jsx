@@ -14,10 +14,10 @@ const HomeHero = () => {
       id: 'welcome',
       type: 'welcome',
       title: 'Bienvenido a SEO Growthers',
-      subtitle: 'Soluciones expertas en Web Development, SEO & Analytics para escalar tus resultados digitales.',
+      subtitle: 'Agencia especializada en desarrollo web y automatización con IA para empresas que buscan escalar su rentabilidad y operaciones.',
       image: '/images/fondo/professional-banner.jpg',
-      link: '/services',
-      cta: 'Solicitar Auditoría Gratuita'
+      link: '/auditoria-seo-gratis',
+      cta: 'Agendá una auditoría gratuita'
     },
     {
       id: 'aluvalle-hero',
@@ -25,7 +25,7 @@ const HomeHero = () => {
       title: 'Aluvalle: Transformación Digital',
       subtitle: 'Rediseño de alta gama y posicionamiento SEO que multiplicó el tráfico x3 para la mayor carpintería de aluminio de la región.',
       image: '/images/aluvalle-premium.webp',
-      link: '/services/success-cases/aluvalle-transformacion-digital',
+      link: '/casos-de-exito/aluvalle-transformacion-digital',
       cta: 'Ver Caso de Estudio',
       badge: 'Destacado: Éxito en Retail'
     }
@@ -192,8 +192,8 @@ const HomeHero = () => {
               {activeSlide.type === 'welcome' ? (
                 <>
                   <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white mb-2 md:mb-4 leading-[1.15] tracking-tighter">
-                    Potenciá tu Crecimiento Digital con <br className="hidden sm:inline" />
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-white to-blue-500">Ingeniería Web, SEO & IA</span>
+                    Desarrollo web y automatización con IA <br className="hidden sm:inline" />
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-white to-blue-500">para hacer crecer tu negocio</span>
                   </h1>
                   <p className="text-base md:text-lg text-gray-200 mb-6 md:mb-8 max-w-3xl font-body leading-relaxed">
                     {activeSlide.subtitle}

@@ -88,7 +88,7 @@ const packages = [
     features: ["Diseño responsive mobile-first", "Formulario de contacto inteligente", "SEO on-page estructurado básico", "Optimización de velocidad extrema (WebP)", "1 revisión de diseño completa", "Hosting inicial de 3 meses incluido"],
     popular: false,
     icon: "web",
-    detailUrl: "/services/landing-pages"
+    detailUrl: "/servicios/desarrollo-web/landing-pages"
   },
   {
     name: "Sitio Corporativo",
@@ -97,7 +97,7 @@ const packages = [
     features: ["Hasta 8 secciones o páginas exclusivas", "Blog integrado con panel autogestionable", "SEO técnico y de indexación profundo", "Schema markup estructurado de marca", "Google Analytics y Search Console", "Panel de administración y control", "3 revisiones de diseño completas", "Soporte VIP post-lanzamiento de 30 días"],
     popular: true,
     icon: "domain",
-    detailUrl: "/services/web-corporativa"
+    detailUrl: "/servicios/desarrollo-web/sitios-corporativos"
   },
   {
     name: "Tienda Online",
@@ -106,7 +106,16 @@ const packages = [
     features: ["Catálogo e inventario de productos ilimitado", "Pasarela de pagos (Mercado Pago, Stripe)", "Carrito y checkout fluido de alta conversión", "Panel intuitivo de gestión de pedidos", "SEO avanzado para categorías y productos", "Correos automatizados de confirmación", "Integración logística con envíos locales", "Soporte técnico VIP extendido de 60 días"],
     popular: false,
     icon: "storefront",
-    detailUrl: "/services/ecommerce"
+    detailUrl: "/servicios/desarrollo-web/ecommerce"
+  },
+  {
+    name: "Sistemas & Apps a Medida",
+    price: "3,500",
+    desc: "Plataformas SaaS, paneles de control y software a medida para escalar las operaciones de tu negocio.",
+    features: ["Arquitectura cloud escalable", "Bases de datos PostgreSQL / Supabase", "Autenticación segura y roles RBAC", "Integraciones con APIs de terceros", "Rendimiento y seguridad empresarial", "Soporte y mantenimiento continuo"],
+    popular: false,
+    icon: "terminal",
+    detailUrl: "/servicios/desarrollo-web/sistemas-a-medida"
   },
 ];
 
@@ -116,16 +125,16 @@ const DesarrolloWebPage = () => {
   return (
     <div className="text-on-surface font-body selection:bg-cyan-500/30 selection:text-white min-h-screen relative overflow-hidden bg-transparent">
       <Helmet>
-        <title>Desarrollo Web Personalizado en Neuquén | Landing Pages y Tiendas Online</title>
-        <meta name="description" content="Agencia de desarrollo web en Neuquén. Landing pages, sitios corporativos y tiendas online con SEO incluido. Diseño mobile-first y velocidad Core Web Vitals 100/100. ¡Cotizá gratis!" />
-        <link rel="canonical" href="https://seogrowthers.com/services/desarrollo-web" />
-        <meta property="og:title" content="Desarrollo Web Personalizado en Neuquén | SEO Growthers" />
-        <meta property="og:description" content="Agencia de desarrollo web en Neuquén. Landing pages y tiendas online con SEO nativo. Core Web Vitals 100/100. ¡Cotizá gratis!" />
-        <meta property="og:url" content="https://seogrowthers.com/services/desarrollo-web" />
+        <title>Desarrollo Web Profesional para Empresas | SEO Growthers</title>
+        <meta name="description" content="Desarrollo web profesional para empresas en Neuquén, Argentina y LatAm. Sitios corporativos, landing pages, e-commerce y software a medida con SEO nativo y velocidad LCP < 1.0s." />
+        <link rel="canonical" href="https://seogrowthers.com/servicios/desarrollo-web" />
+        <meta property="og:title" content="Desarrollo Web Profesional para Empresas | SEO Growthers" />
+        <meta property="og:description" content="Sitios corporativos, tiendas online y software a medida con rendimiento Core Web Vitals 100/100 y SEO de élite." />
+        <meta property="og:url" content="https://seogrowthers.com/servicios/desarrollo-web" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="https://seogrowthers.com/logo_kiwi.png" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Desarrollo Web Personalizado en Neuquén | SEO Growthers" />
+        <meta name="twitter:title" content="Desarrollo Web Profesional para Empresas | SEO Growthers" />
         <meta name="twitter:description" content="Agencia de desarrollo web en Neuquén. Landing pages y tiendas online con SEO nativo. Core Web Vitals 100/100." />
         <meta name="keywords" content="desarrollo web neuquen, diseño web profesional, crear pagina web, tienda online neuquen, landing page argentina" />
         <script type="application/ld+json">{JSON.stringify({
@@ -194,8 +203,8 @@ const DesarrolloWebPage = () => {
             </div>
 
             <h1 className="font-headline text-4xl md:text-6xl lg:text-7.5xl font-black text-white tracking-tight leading-[1.05] mb-8">
-              Sitios Web de Alto Rendimiento que <br/>
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-white to-blue-500 animate-gradient-x">Convierten Visitas en Clientes</span>
+              Desarrollo Web profesional <br/>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-white to-blue-500 animate-gradient-x">para empresas</span>
             </h1>
 
             <p className="max-w-3xl text-slate-300 text-lg md:text-xl font-light leading-relaxed mb-12">

@@ -18,26 +18,32 @@ import {
 const navLinks = [
   { 
     name: 'Servicios', 
-    href: '/services', 
+    href: '/servicios', 
     hasDropdown: true,
     subLinks: [
       {
         name: 'Desarrollo Web',
-        href: '/services/desarrollo-web',
+        href: '/servicios/desarrollo-web',
         icon: Code2,
         description: 'Sitios de alto rendimiento, landing pages y software.',
       },
       {
-        name: 'Marketing Digital',
-        href: '/services/marketing-digital',
-        icon: Megaphone,
-        description: 'Performance Pack, Growth Partner y estrategias de conversión.',
+        name: 'Automatización IA',
+        href: '/servicios/automatizacion-ia',
+        icon: Bot,
+        description: 'Flujos inteligentes con IA, chatbots y agentes autónomos.',
       },
       {
-        name: 'Automatización IA',
-        href: '/services/automatizacion-ia',
-        icon: Bot,
-        description: 'Flujos inteligentes con IA, RPA y agentes autónomos.',
+        name: 'SEO & Posicionamiento',
+        href: '/servicios/seo',
+        icon: Search,
+        description: 'Estrategias de visibilidad y captación orgánica en Google.',
+      },
+      {
+        name: 'Marketing Digital',
+        href: '/servicios/marketing-digital',
+        icon: Megaphone,
+        description: 'Performance Pack, Growth Partner y conversión.',
       },
     ]
   },
@@ -85,8 +91,9 @@ const navLinks = [
       },
     ]
   },
-  { name: 'Clientes', href: '/clientes' },
-  { name: 'Nosotros', href: '/nosotros' },
+  { name: 'Casos de Éxito', href: '/casos-de-exito' },
+  { name: 'Sobre Nosotros', href: '/sobre-nosotros' },
+  { name: 'Contacto', href: '/contacto' },
 ];
 
 const NavigationMenu = ({ variant = 'horizontal', className }) => {

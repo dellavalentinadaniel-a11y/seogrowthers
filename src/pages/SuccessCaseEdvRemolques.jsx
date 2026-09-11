@@ -29,7 +29,7 @@ const SuccessCaseEdvRemolques = () => {
     title: "Caso EDV Remolques: Captación Táctica y Conversión B2B | SEO Growthers",
     description: "Descubre cómo escalamos EDV Remolques en Neuquén: Landing page de alta conversión, 10/10 en Quality Score de Google Ads y tasa de conversión del 6.4%.",
     image: "/images/edv-remolques-hero.webp",
-    url: "https://seogrowthers.com/services/success-cases/edv-remolques-tactica-logistica"
+    url: "https://seogrowthers.com/casos-de-exito/edv-remolques-tactica-logistica"
   };
 
   const fleet = [

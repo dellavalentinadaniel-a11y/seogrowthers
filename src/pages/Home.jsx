@@ -119,19 +119,19 @@ const Home = () => {
   return (
     <>
       <Helmet>
-        <title>Desarrollo Web, SEO y Automatización con IA en Neuquén</title>
-        <meta name="description" content="Agencia digital especializada en SEO, desarrollo web y automatización con IA en Neuquén. Estrategias de datos que impulsan resultados. ¡Contáctanos!" />
+        <title>Desarrollo Web y Automatización con IA en Neuquén | SEO Growthers</title>
+        <meta name="description" content="Agencia digital en Neuquén especializada en desarrollo web y automatización con IA para empresas de Argentina y Latinoamérica. Pedí tu auditoría gratuita." />
         <link rel="canonical" href="https://seogrowthers.com/" />
-        <meta property="og:title" content="Desarrollo Web, SEO y Automatización con IA en Neuquén" />
-        <meta property="og:description" content="Agencia digital especializada en SEO, desarrollo web y automatización con IA en Neuquén. Estrategias de datos que impulsan resultados. ¡Contáctanos!" />
+        <meta property="og:title" content="Desarrollo Web y Automatización con IA en Neuquén | SEO Growthers" />
+        <meta property="og:description" content="Agencia digital en Neuquén especializada en desarrollo web y automatización con IA para empresas de Argentina y Latinoamérica. Pedí tu auditoría gratuita." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://seogrowthers.com/" />
         <meta property="og:image" content="https://seogrowthers.com/logo_kiwi.png" />
         <meta property="og:locale" content="es_AR" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@SEOGrowthers" />
-        <meta name="twitter:title" content="Desarrollo Web, SEO y Automatización con IA en Neuquén" />
-        <meta name="twitter:description" content="Agencia digital especializada en SEO, desarrollo web y automatización con IA en Neuquén. Estrategias de datos que impulsan resultados. ¡Contáctanos!" />
+        <meta name="twitter:title" content="Desarrollo Web y Automatización con IA en Neuquén | SEO Growthers" />
+        <meta name="twitter:description" content="Agencia digital en Neuquén especializada en desarrollo web y automatización con IA para empresas de Argentina y Latinoamérica. Pedí tu auditoría gratuita." />
         <meta name="twitter:image" content="https://seogrowthers.com/logo_kiwi.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />

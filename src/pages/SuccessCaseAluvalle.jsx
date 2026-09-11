@@ -29,7 +29,7 @@ const SuccessCaseAluvalle = () => {
     title: "Caso Aluvalle: +300% de Tráfico Orgánico y Web Vitals | SEO Growthers",
     description: "Descubre cómo SEOGrowthers transformó la presencia digital de Aluvalle: +300% en tráfico orgánico, LCP de 1.1s y tasa de conversión récord de 0.5% a 3.8%.",
     image: "/images/aluvalle-case.webp",
-    url: "https://seogrowthers.com/services/success-cases/aluvalle-transformacion-digital"
+    url: "https://seogrowthers.com/casos-de-exito/aluvalle-transformacion-digital"
   };
 
   return (

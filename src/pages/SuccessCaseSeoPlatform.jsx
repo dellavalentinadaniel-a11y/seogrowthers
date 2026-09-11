@@ -81,7 +81,7 @@ const SuccessCaseSeoPlatform = () => {
     title: "Caso Propio: Arquitectura Headless y Agentes Autónomos | SEO Growthers",
     description: "Detrás del código de SEO Growthers: arquitectura headless con React, Supabase Postgres, scripts en Python y agentes de IA autónomos con 100/100 en Lighthouse.",
     image: "/images/seo-platform-showcase.webp",
-    url: "https://seogrowthers.com/services/success-cases/seo-growthers-plataforma-ecosistema"
+    url: "https://seogrowthers.com/casos-de-exito/seo-growthers-plataforma-ecosistema"
   };
 
   return (

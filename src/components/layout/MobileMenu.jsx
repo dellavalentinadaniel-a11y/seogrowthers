@@ -20,23 +20,28 @@ import {
 const navLinks = [
   { 
     name: 'Servicios', 
-    href: '/services', 
+    href: '/servicios', 
     hasDropdown: true,
     subLinks: [
       {
         name: 'Desarrollo Web',
-        href: '/services/desarrollo-web',
+        href: '/servicios/desarrollo-web',
         icon: Code2,
       },
       {
-        name: 'Marketing Digital',
-        href: '/services/marketing-digital',
-        icon: Megaphone,
+        name: 'Automatización IA',
+        href: '/servicios/automatizacion-ia',
+        icon: Bot,
       },
       {
-        name: 'Automatización IA',
-        href: '/services/automatizacion-ia',
-        icon: Bot,
+        name: 'SEO & Posicionamiento',
+        href: '/servicios/seo',
+        icon: Search,
+      },
+      {
+        name: 'Marketing Digital',
+        href: '/servicios/marketing-digital',
+        icon: Megaphone,
       },
     ]
   },
@@ -79,8 +84,9 @@ const navLinks = [
       },
     ]
   },
-  { name: 'Clientes', href: '/clientes' },
-  { name: 'Nosotros', href: '/nosotros' },
+  { name: 'Casos de Éxito', href: '/casos-de-exito' },
+  { name: 'Sobre Nosotros', href: '/sobre-nosotros' },
+  { name: 'Contacto', href: '/contacto' },
 ];
 
 const MobileMenu = () => {

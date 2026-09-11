@@ -42,30 +42,31 @@ const Footer = () => {
 
     const footerSections = [
         {
-            title: 'Enlaces Rápidos',
+            title: 'Servicios Core',
             links: [
-                { name: 'Inicio', href: '/' },
-                { name: 'Servicios', href: '/services' },
-                { name: 'Recursos', href: '/resources' },
-                { name: 'Herramientas', href: '/tools' },
+                { name: 'Desarrollo Web', href: '/servicios/desarrollo-web' },
+                { name: 'Automatización con IA', href: '/servicios/automatizacion-ia' },
+                { name: 'SEO & Posicionamiento', href: '/servicios/seo' },
+                { name: 'Marketing Digital', href: '/servicios/marketing-digital' },
             ],
         },
         {
-            title: 'Nosotros',
+            title: 'Empresa',
             links: [
-                { name: 'Quiénes somos', href: '/about' },
-                { name: 'Auditoría SEO Gratis', href: '/auditoria-seo-gratis' },
-                { name: 'Casos de Éxito', href: '/services/success-cases' },
-                { name: 'Blog', href: '/blog' },
+                { name: 'Sobre Nosotros', href: '/sobre-nosotros' },
+                { name: 'Casos de Éxito', href: '/casos-de-exito' },
+                { name: 'Auditoría Gratuita', href: '/auditoria-seo-gratis' },
+                { name: 'Blog & Recursos', href: '/blog' },
                 { name: 'Trabaja con nosotros', href: '/trabaja-con-nosotros' },
             ],
         },
         {
-            title: 'Legal',
+            title: 'Legal & Contacto',
             links: [
-                { name: 'Política de Privacidad', href: '/privacy-policy' },
-                { name: 'Términos de Servicio', href: '/terms-of-service' },
-                { name: 'Contacto', href: '/contact' },
+                { name: 'Contacto Directo', href: '/contacto' },
+                { name: 'Política de Privacidad', href: '/legales/privacidad' },
+                { name: 'Términos y Condiciones', href: '/legales/terminos' },
+                { name: 'Recursos & Guías', href: '/recursos' },
             ],
         },
     ];

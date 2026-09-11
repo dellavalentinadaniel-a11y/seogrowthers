@@ -22,10 +22,10 @@ const SuccessCaseInmoFuture = () => {
       <Helmet>
         <title>Caso InmoFuture: Plataforma PropTech de Alto Rendimiento | SEO Growthers</title>
         <meta name="description" content="Caso de éxito InmoFuture: plataforma inmobiliaria premium con buscador inteligente, CRM integrado. LCP de 4.5s a 1.2s, conversión de 1.2% a 5.5%." />
-        <link rel="canonical" href="https://seogrowthers.com/services/success-cases/inmofuture-plataforma-inmobiliaria" />
+        <link rel="canonical" href="https://seogrowthers.com/casos-de-exito/inmofuture-plataforma-inmobiliaria" />
         <meta property="og:title" content="Caso InmoFuture: Plataforma PropTech de Alto Rendimiento | SEO Growthers" />
         <meta property="og:description" content="Plataforma inmobiliaria premium: +358% en conversión, LCP 1.2s, CRM integrado." />
-        <meta property="og:url" content="https://seogrowthers.com/services/success-cases/inmofuture-plataforma-inmobiliaria" />
+        <meta property="og:url" content="https://seogrowthers.com/casos-de-exito/inmofuture-plataforma-inmobiliaria" />
         <meta property="og:type" content="article" />
         <meta property="og:image" content="https://seogrowthers.com/api/og?title=InmoFuture%3A+Ecosistema+Digital&subtitle=%2B358%25+conversi%C3%B3n&type=case" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>

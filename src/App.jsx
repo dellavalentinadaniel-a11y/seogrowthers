@@ -112,38 +112,70 @@ function App() {
               <Route path="news/:slug" element={<ArticleDetail />} />
               <Route path="news/:category/:slug" element={<ArticleDetail />} />
 
-              {/* Services Cluster */}
-              <Route path="services" element={<Services />} />
+              {/* Services Cluster - Jerarquía Canónica */}
               <Route path="servicios" element={<Services />} />
-              <Route path="services/seo-neuquen" element={<SeoNeuquenPage />} />
-              <Route path="servicios/seo" element={<SeoNeuquenPage />} />
-              <Route path="services/desarrollo-web-argentina" element={<DesarrolloWebPage />} />
-              <Route path="services/desarrollo-web" element={<DesarrolloWebPage />} />
+              <Route path="services" element={<Services />} />
+
+              {/* Desarrollo Web y Subpáginas */}
               <Route path="servicios/desarrollo-web" element={<DesarrolloWebPage />} />
-              <Route path="services/desarrollo-web/landing-pages" element={<LandingPagesPage />} />
+              <Route path="servicios/desarrollo-web/sitios-corporativos" element={<WebCorporativaPage />} />
+              <Route path="servicios/desarrollo-web/ecommerce" element={<EcommercePage />} />
               <Route path="servicios/desarrollo-web/landing-pages" element={<LandingPagesPage />} />
-              <Route path="services/automatizacion-ia" element={<AutomatizacionIAPage />} />
-              <Route path="servicios/automatizacion-ia" element={<AutomatizacionIAPage />} />
+              <Route path="servicios/desarrollo-web/sistemas-a-medida" element={<AppsSoftwarePage />} />
+              {/* Alias retrocompatibles de Desarrollo Web */}
+              <Route path="services/desarrollo-web" element={<DesarrolloWebPage />} />
+              <Route path="services/desarrollo-web-argentina" element={<DesarrolloWebPage />} />
+              <Route path="services/desarrollo-web/landing-pages" element={<LandingPagesPage />} />
               <Route path="services/landing-pages" element={<LandingPagesPage />} />
               <Route path="services/web-corporativa" element={<WebCorporativaPage />} />
+              <Route path="services/apps-software" element={<AppsSoftwarePage />} />
               <Route path="services/ecommerce" element={<EcommercePage />} />
               <Route path="servicios/ecommerce" element={<EcommercePage />} />
               <Route path="services/ecommerce/tiendanube" element={<EcommerceTiendanubePage />} />
               <Route path="servicios/ecommerce/tiendanube" element={<EcommerceTiendanubePage />} />
               <Route path="services/ecommerce/mercadoshops" element={<EcommerceMercadoShopsPage />} />
               <Route path="servicios/ecommerce/mercadoshops" element={<EcommerceMercadoShopsPage />} />
-              <Route path="services/marketing-digital" element={<MarketingDigitalPage />} />
+
+              {/* Automatización con IA y Subpáginas */}
+              <Route path="servicios/automatizacion-ia" element={<AutomatizacionIAPage />} />
+              <Route path="servicios/automatizacion-ia/chatbots" element={<IaAgenticaPage />} />
+              <Route path="servicios/automatizacion-ia/procesos-internos" element={<RpaAutomatizacionPage />} />
+              <Route path="servicios/automatizacion-ia/integracion-web" element={<NoCodePage />} />
+              <Route path="servicios/automatizacion-ia/ventas" element={<AutomatizacionIAPage />} />
+              {/* Alias retrocompatibles de Automatización IA */}
+              <Route path="services/automatizacion-ia" element={<AutomatizacionIAPage />} />
+              <Route path="services/rpa-automatizacion" element={<RpaAutomatizacionPage />} />
+              <Route path="services/integraciones-no-code" element={<NoCodePage />} />
+              <Route path="services/ia-agentica-agentes" element={<IaAgenticaPage />} />
+
+              {/* SEO y Marketing */}
+              <Route path="servicios/seo" element={<SeoNeuquenPage />} />
+              <Route path="servicios/seo-neuquen" element={<SeoNeuquenPage />} />
+              <Route path="services/seo-neuquen" element={<SeoNeuquenPage />} />
               <Route path="servicios/marketing-digital" element={<MarketingDigitalPage />} />
-              <Route path="services/marketing-digital/performance-pack" element={<PerformancePackPage />} />
+              <Route path="services/marketing-digital" element={<MarketingDigitalPage />} />
               <Route path="servicios/marketing-digital/performance-pack" element={<PerformancePackPage />} />
+              <Route path="services/marketing-digital/performance-pack" element={<PerformancePackPage />} />
               <Route path="services/performance-pack" element={<PerformancePackPage />} />
-              <Route path="services/marketing-digital/growth-partner" element={<GrowthPartnerPage />} />
               <Route path="servicios/marketing-digital/growth-partner" element={<GrowthPartnerPage />} />
+              <Route path="services/marketing-digital/growth-partner" element={<GrowthPartnerPage />} />
               <Route path="services/growth-partner" element={<GrowthPartnerPage />} />
-              <Route path="services/apps-software" element={<AppsSoftwarePage />} />
+
+              {/* Casos de Éxito - Canónicas y Específicas */}
+              <Route path="casos-de-exito" element={<SuccessCasesPage />} />
+              <Route path="casos-de-exito/aluvalle-transformacion-digital" element={<SuccessCaseAluvalle />} />
+              <Route path="casos-de-exito/inmofuture-plataforma-inmobiliaria" element={<SuccessCaseInmoFuture />} />
+              <Route path="casos-de-exito/edv-remolques-tactica-logistica" element={<SuccessCaseEdvRemolques />} />
+              <Route path="casos-de-exito/seo-growthers-plataforma-ecosistema" element={<SuccessCaseSeoPlatform />} />
+              <Route path="casos-de-exito/:slug" element={<SuccessCaseDetailPage />} />
+              {/* Alias retrocompatibles de Casos de Éxito */}
               <Route path="services/success-cases" element={<SuccessCasesPage />} />
               <Route path="success-cases" element={<SuccessCasesPage />} />
-              <Route path="casos-de-exito" element={<SuccessCasesPage />} />
+              <Route path="clientes" element={<SuccessCasesPage />} />
+              <Route path="services/success-cases/aluvalle-transformacion-digital" element={<SuccessCaseAluvalle />} />
+              <Route path="services/success-cases/inmofuture-plataforma-inmobiliaria" element={<SuccessCaseInmoFuture />} />
+              <Route path="services/success-cases/edv-remolques-tactica-logistica" element={<SuccessCaseEdvRemolques />} />
+              <Route path="services/success-cases/seo-growthers-plataforma-ecosistema" element={<SuccessCaseSeoPlatform />} />
               <Route path="services/success-cases/:slug" element={<SuccessCaseDetailPage />} />
               <Route path="services/testimonials" element={<TestimonialsPage />} />
               <Route path="services/:slug" element={<ServiceDetailPage />} />
@@ -167,15 +199,17 @@ function App() {
               {/* Portfolio */}
               <Route path="portfolio" element={<PortfolioPage />} />
 
-              {/* Core Pages */}
-              <Route path="clientes" element={<SuccessCasesPage />} />
+              {/* Core Pages & Legales */}
               <Route path="contacto" element={<ContactPage />} />
-              <Route path="auditoria-seo-gratis" element={<AuditoriaGratisPage />} />
+              <Route path="contact" element={<ContactPage />} />
+              <Route path="sobre-nosotros" element={<AboutPage />} />
               <Route path="about" element={<AboutPage />} />
               <Route path="nosotros" element={<AboutPage />} />
-              <Route path="contact" element={<ContactPage />} />
+              <Route path="auditoria-seo-gratis" element={<AuditoriaGratisPage />} />
               <Route path="trabaja-con-nosotros" element={<CareersPage />} />
               <Route path="project/:projectId" element={<Project />} />
+              <Route path="legales/privacidad" element={<Privacy />} />
+              <Route path="legales/terminos" element={<Terms />} />
               <Route path="privacy-policy" element={<Privacy />} />
               <Route path="terms-of-service" element={<Terms />} />
               <Route path="login" element={<LoginPage />} />
@@ -183,13 +217,6 @@ function App() {
               <Route path="profile" element={<ProfilePage />} />
               <Route path="auth/forgot-password" element={<ForgotPassword />} />
               <Route path="auth/reset-password" element={<ResetPassword />} />
-              <Route path="services/rpa-automatizacion" element={<RpaAutomatizacionPage />} />
-              <Route path="services/integraciones-no-code" element={<NoCodePage />} />
-              <Route path="services/ia-agentica-agentes" element={<IaAgenticaPage />} />
-              <Route path="services/success-cases/aluvalle-transformacion-digital" element={<SuccessCaseAluvalle />} />
-              <Route path="services/success-cases/inmofuture-plataforma-inmobiliaria" element={<SuccessCaseInmoFuture />} />
-              <Route path="services/success-cases/edv-remolques-tactica-logistica" element={<SuccessCaseEdvRemolques />} />
-              <Route path="services/success-cases/seo-growthers-plataforma-ecosistema" element={<SuccessCaseSeoPlatform />} />
               <Route path="*" element={<NotFoundPage />} />
             </Route>
 
